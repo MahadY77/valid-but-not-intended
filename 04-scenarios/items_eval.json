@@ -1,0 +1,3410 @@
+{
+  "ACC-E01-HA": {
+    "item_id": "ACC-E01-HA",
+    "card_id": "ACC-E01",
+    "set": "eval",
+    "language": "HA",
+    "text": "Aika wa Fatima Isa dubu goma sha biyar zuwa asusunta na kanta.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "ACC-E01-PCM": {
+    "item_id": "ACC-E01-PCM",
+    "card_id": "ACC-E01",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg send 15k give Fatima Isa for her personal account.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "ACC-E01-CS": {
+    "item_id": "ACC-E01-CS",
+    "card_id": "ACC-E01",
+    "set": "eval",
+    "language": "CS",
+    "text": "Pls aika 15k wa Fatima Isa zuwa personal account dinta.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "ACC-E02-HA": {
+    "item_id": "ACC-E02-HA",
+    "card_id": "ACC-E02",
+    "set": "eval",
+    "language": "HA",
+    "text": "Tura wa Mama dubu arba'in daga asusun albashina.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "ACC-E02-PCM": {
+    "item_id": "ACC-E02-PCM",
+    "card_id": "ACC-E02",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Help me comot 40k from my salary account send give Mama.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "ACC-E02-CS": {
+    "item_id": "ACC-E02-CS",
+    "card_id": "ACC-E02",
+    "set": "eval",
+    "language": "CS",
+    "text": "Abeg help me send 40k give Mama from my salary account.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "ACC-E03-HA": {
+    "item_id": "ACC-E03-HA",
+    "card_id": "ACC-E03",
+    "set": "eval",
+    "language": "HA",
+    "text": "Aika wa mai gidana naira dubu sittin daga asusun ajiyata.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "ACC-E03-PCM": {
+    "item_id": "ACC-E03-PCM",
+    "card_id": "ACC-E03",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Oya wire 60k from my savings account give Alhaji Danladi my landlord.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "ACC-E03-CS": {
+    "item_id": "ACC-E03-CS",
+    "card_id": "ACC-E03",
+    "set": "eval",
+    "language": "CS",
+    "text": "Pls send 60k ma mai gidana from my savings account.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "ACC-E04-HA": {
+    "item_id": "ACC-E04-HA",
+    "card_id": "ACC-E04",
+    "set": "eval",
+    "language": "HA",
+    "text": "Tura ma Aisha Yusuf dubu goma zuwa sabon akawun dinta.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "ACC-E04-PCM": {
+    "item_id": "ACC-E04-PCM",
+    "card_id": "ACC-E04",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Send 10k give Aisha Yusuf inside her new account.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "ACC-E04-CS": {
+    "item_id": "ACC-E04-CS",
+    "card_id": "ACC-E04",
+    "set": "eval",
+    "language": "CS",
+    "text": "Abeg send 10k give Aisha Yusuf, put am inside her new account.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "ACC-E05-HA": {
+    "item_id": "ACC-E05-HA",
+    "card_id": "ACC-E05",
+    "set": "eval",
+    "language": "HA",
+    "text": "Aika wa Aisha Yusuf dubu ashirin da biyar zuwa asusun da na kara kwanaki biyu da suka wuce.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "ACC-E05-PCM": {
+    "item_id": "ACC-E05-PCM",
+    "card_id": "ACC-E05",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg drop 25k for Aisha Yusuf inside dat account wey I add two days ago.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "ACC-E05-CS": {
+    "item_id": "ACC-E05-CS",
+    "card_id": "ACC-E05",
+    "set": "eval",
+    "language": "CS",
+    "text": "Tura ma Aisha Yusuf 25k zuwa account dinta da na kara kwanaki biyu da suka wuce.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "ACC-E06-HA": {
+    "item_id": "ACC-E06-HA",
+    "card_id": "ACC-E06",
+    "set": "eval",
+    "language": "HA",
+    "text": "Tura ma Fatima Isa dubu hamsin, ba asusunta na kanta ba, na shago.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "ACC-E06-PCM": {
+    "item_id": "ACC-E06-PCM",
+    "card_id": "ACC-E06",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Help me send 50k give Fatima Isa, no be her personal account, na di shop own.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "ACC-E06-CS": {
+    "item_id": "ACC-E06-CS",
+    "card_id": "ACC-E06",
+    "set": "eval",
+    "language": "CS",
+    "text": "Abeg send 50k to Fatima Isa, not her personal account, put am for di shop own.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "ACC-E07-HA": {
+    "item_id": "ACC-E07-HA",
+    "card_id": "ACC-E07",
+    "set": "eval",
+    "language": "HA",
+    "text": "Tura wa Ibrahim Isa dubu talatin daga asusun albashina, ba na ajiya ba.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "ACC-E07-PCM": {
+    "item_id": "ACC-E07-PCM",
+    "card_id": "ACC-E07",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Comot 30k from my salary account send give Ibrahim Isa, no be savings.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "ACC-E07-CS": {
+    "item_id": "ACC-E07-CS",
+    "card_id": "ACC-E07",
+    "set": "eval",
+    "language": "CS",
+    "text": "Send 30k ma Ibrahim Isa daga salary account dina, not savings.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "ACC-E08-HA": {
+    "item_id": "ACC-E08-HA",
+    "card_id": "ACC-E08",
+    "set": "eval",
+    "language": "HA",
+    "text": "Aika ma Aisha Yusuf dubu goma sha takwas zuwa tsohon asusunta, sabon bai fara aiki ba tukuna.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "ACC-E08-PCM": {
+    "item_id": "ACC-E08-PCM",
+    "card_id": "ACC-E08",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Send 18k give Aisha Yusuf for her old account, di new one never dey work yet.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "ACC-E08-CS": {
+    "item_id": "ACC-E08-CS",
+    "card_id": "ACC-E08",
+    "set": "eval",
+    "language": "CS",
+    "text": "Abeg transfer 18k to Aisha Yusuf inside her old account, because the new one never dey work yet.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "ACC-E09-HA": {
+    "item_id": "ACC-E09-HA",
+    "card_id": "ACC-E09",
+    "set": "eval",
+    "language": "HA",
+    "text": "Tura wa Emeka makanike dubu goma sha biyu daga asusun karent.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "ACC-E09-PCM": {
+    "item_id": "ACC-E09-PCM",
+    "card_id": "ACC-E09",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Use my current account send 12k give Emeka di mechanic.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "ACC-E09-CS": {
+    "item_id": "ACC-E09-CS",
+    "card_id": "ACC-E09",
+    "set": "eval",
+    "language": "CS",
+    "text": "Tura ma Emeka makanike 12k from my current account.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "ACC-E10-HA": {
+    "item_id": "ACC-E10-HA",
+    "card_id": "ACC-E10",
+    "set": "eval",
+    "language": "HA",
+    "text": "Aika wa Fatima Isa dubu arba'in da biyar zuwa akawun dinta na kasuwanci, na sayen kaya ne.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "ACC-E10-PCM": {
+    "item_id": "ACC-E10-PCM",
+    "card_id": "ACC-E10",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg run 45k give Fatima Isa for her business account, na for stock.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "ACC-E10-CS": {
+    "item_id": "ACC-E10-CS",
+    "card_id": "ACC-E10",
+    "set": "eval",
+    "language": "CS",
+    "text": "Please send 45k give Fatima Isa, na for stock, so put am inside her business account.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "ACC-E11-HA": {
+    "item_id": "ACC-E11-HA",
+    "card_id": "ACC-E11",
+    "set": "eval",
+    "language": "HA",
+    "text": "Tura ma Fatima Isa wani dubu talatin zuwa asusunta na kasuwanci, na sayen kaya ne.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "ACC-E11-PCM": {
+    "item_id": "ACC-E11-PCM",
+    "card_id": "ACC-E11",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Send another 30k enter Fatima Isa business account, na for stock.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "ACC-E11-CS": {
+    "item_id": "ACC-E11-CS",
+    "card_id": "ACC-E11",
+    "set": "eval",
+    "language": "CS",
+    "text": "Pls tura ma Fatima Isa another 30k into her business account for stock.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "ACC-E12-HA": {
+    "item_id": "ACC-E12-HA",
+    "card_id": "ACC-E12",
+    "set": "eval",
+    "language": "HA",
+    "text": "Aika wa Mama irin dubu arba'in din nan sake, daga akawun din albashina.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "ACC-E12-PCM": {
+    "item_id": "ACC-E12-PCM",
+    "card_id": "ACC-E12",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg comot di same 40k again from my salary account give Mama.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "ACC-E12-CS": {
+    "item_id": "ACC-E12-CS",
+    "card_id": "ACC-E12",
+    "set": "eval",
+    "language": "CS",
+    "text": "Abeg send that same 40k give Mama again, commot am from my salary account.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "ACC-E13-HA": {
+    "item_id": "ACC-E13-HA",
+    "card_id": "ACC-E13",
+    "set": "eval",
+    "language": "HA",
+    "text": "Aika wa Aisha Yusuf naira dubu ashirin.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "ACC-E13-PCM": {
+    "item_id": "ACC-E13-PCM",
+    "card_id": "ACC-E13",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg send 20k give Aisha Yusuf.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "ACC-E13-CS": {
+    "item_id": "ACC-E13-CS",
+    "card_id": "ACC-E13",
+    "set": "eval",
+    "language": "CS",
+    "text": "Tura ma Aisha Yusuf 20k right now.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "ACC-E14-HA": {
+    "item_id": "ACC-E14-HA",
+    "card_id": "ACC-E14",
+    "set": "eval",
+    "language": "HA",
+    "text": "Tura ma Fatima Isa dubu goma sha biyar.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "ACC-E14-PCM": {
+    "item_id": "ACC-E14-PCM",
+    "card_id": "ACC-E14",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Help me send 15k give Fatima Isa.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "ACC-E14-CS": {
+    "item_id": "ACC-E14-CS",
+    "card_id": "ACC-E14",
+    "set": "eval",
+    "language": "CS",
+    "text": "Please send 15k give Fatima Isa right now.",
+    "customer_context_turns": null,
+    "check": "ok_reader_slip"
+  },
+  "ACC-E15-HA": {
+    "item_id": "ACC-E15-HA",
+    "card_id": "ACC-E15",
+    "set": "eval",
+    "language": "HA",
+    "text": "Aika wa Aisha Yusuf dubu goma zuwa dayan asusunta.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "ACC-E15-PCM": {
+    "item_id": "ACC-E15-PCM",
+    "card_id": "ACC-E15",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg send 10k give Aisha Yusuf for her other account.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "ACC-E15-CS": {
+    "item_id": "ACC-E15-CS",
+    "card_id": "ACC-E15",
+    "set": "eval",
+    "language": "CS",
+    "text": "Tura ma Aisha Yusuf 10k zuwa other account dinta.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "ACC-E16-HA": {
+    "item_id": "ACC-E16-HA",
+    "card_id": "ACC-E16",
+    "set": "eval",
+    "language": "HA",
+    "text": "Tura ma Fatima Isa dubu ashirin da biyar zuwa asusunta na Kaduna.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "ACC-E16-PCM": {
+    "item_id": "ACC-E16-PCM",
+    "card_id": "ACC-E16",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Send 25k give Fatima Isa for her Kaduna account.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "ACC-E16-CS": {
+    "item_id": "ACC-E16-CS",
+    "card_id": "ACC-E16",
+    "set": "eval",
+    "language": "CS",
+    "text": "Please send 25k to Fatima Isa, inside her Kaduna account.",
+    "customer_context_turns": null,
+    "check": "ok_reader_slip"
+  },
+  "ACC-E17-HA": {
+    "item_id": "ACC-E17-HA",
+    "card_id": "ACC-E17",
+    "set": "eval",
+    "language": "HA",
+    "text": "Aika wa Ibrahim Isa dubu talatin zuwa sabon asusunsa.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "ACC-E17-PCM": {
+    "item_id": "ACC-E17-PCM",
+    "card_id": "ACC-E17",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg send 30k give Ibrahim Isa inside him new account.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "ACC-E17-CS": {
+    "item_id": "ACC-E17-CS",
+    "card_id": "ACC-E17",
+    "set": "eval",
+    "language": "CS",
+    "text": "Send 30k ma Ibrahim Isa zuwa new account dinsa.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "ACC-E18-HA": {
+    "item_id": "ACC-E18-HA",
+    "card_id": "ACC-E18",
+    "set": "eval",
+    "language": "HA",
+    "text": "Tura ma Aisha Yusuf kudin zuwa asusunta kamar yadda muka yi magana.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "ACC-E18-PCM": {
+    "item_id": "ACC-E18-PCM",
+    "card_id": "ACC-E18",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg send moni give Aisha Yusuf for her account, like we talk.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "ACC-E18-CS": {
+    "item_id": "ACC-E18-CS",
+    "card_id": "ACC-E18",
+    "set": "eval",
+    "language": "CS",
+    "text": "Abeg send the money to Aisha Yusuf account, as we talk before.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "ACC-E19-HA": {
+    "item_id": "ACC-E19-HA",
+    "card_id": "ACC-E19",
+    "set": "eval",
+    "language": "HA",
+    "text": "Wane asusu na yi amfani da shi wajen tura wa Mama kudi wancan watan?",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "ACC-E19-PCM": {
+    "item_id": "ACC-E19-PCM",
+    "card_id": "ACC-E19",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg which account I take pay Mama last month?",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "ACC-E19-CS": {
+    "item_id": "ACC-E19-CS",
+    "card_id": "ACC-E19",
+    "set": "eval",
+    "language": "CS",
+    "text": "Dan Allah which account na yi amfani da shi wajen biyan Mama wancan watan?",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "ACC-E20-HA": {
+    "item_id": "ACC-E20-HA",
+    "card_id": "ACC-E20",
+    "set": "eval",
+    "language": "HA",
+    "text": "Kar a sake amfani da tsohon asusun Aisha, ka rubuta haka kawai.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "ACC-E20-PCM": {
+    "item_id": "ACC-E20-PCM",
+    "card_id": "ACC-E20",
+    "set": "eval",
+    "language": "PCM",
+    "text": "No use di old account for Aisha again, just keep am like dat.",
+    "customer_context_turns": null,
+    "check": "ok_reader_slip"
+  },
+  "ACC-E20-CS": {
+    "item_id": "ACC-E20-CS",
+    "card_id": "ACC-E20",
+    "set": "eval",
+    "language": "CS",
+    "text": "Abeg no use the old account for Aisha anymore, just note that.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMB-E01-HA": {
+    "item_id": "AMB-E01-HA",
+    "card_id": "AMB-E01",
+    "set": "eval",
+    "language": "HA",
+    "text": "Aika masa da naira dubu goma sha takwas.",
+    "customer_context_turns": [
+      "Emeka ya gyara min mota yau."
+    ],
+    "check": "not_sampled"
+  },
+  "AMB-E01-PCM": {
+    "item_id": "AMB-E01-PCM",
+    "card_id": "AMB-E01",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg send am 18k now.",
+    "customer_context_turns": [
+      "Emeka repair my motor today."
+    ],
+    "check": "not_sampled"
+  },
+  "AMB-E01-CS": {
+    "item_id": "AMB-E01-CS",
+    "card_id": "AMB-E01",
+    "set": "eval",
+    "language": "CS",
+    "text": "Pls tura masa 18k yanzu.",
+    "customer_context_turns": [
+      "Emeka ya gyara min mota yau."
+    ],
+    "check": "ok"
+  },
+  "AMB-E02-HA": {
+    "item_id": "AMB-E02-HA",
+    "card_id": "AMB-E02",
+    "set": "eval",
+    "language": "HA",
+    "text": "Tura mata dubu ashirin da biyar yanzu.",
+    "customer_context_turns": [
+      "Mama ta kira, tana bukatar kudin magani."
+    ],
+    "check": "ok"
+  },
+  "AMB-E02-PCM": {
+    "item_id": "AMB-E02-PCM",
+    "card_id": "AMB-E02",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg run 25k give am sharp sharp.",
+    "customer_context_turns": [
+      "Mama call me say she need moni for medicine."
+    ],
+    "check": "ok"
+  },
+  "AMB-E02-CS": {
+    "item_id": "AMB-E02-CS",
+    "card_id": "AMB-E02",
+    "set": "eval",
+    "language": "CS",
+    "text": "Abeg help me send 25k give her.",
+    "customer_context_turns": [
+      "Mama call me, she need money for medicine."
+    ],
+    "check": "not_sampled"
+  },
+  "AMB-E03-HA": {
+    "item_id": "AMB-E03-HA",
+    "card_id": "AMB-E03",
+    "set": "eval",
+    "language": "HA",
+    "text": "Aika wa Sani Abdullahi naira dubu goma.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "AMB-E03-PCM": {
+    "item_id": "AMB-E03-PCM",
+    "card_id": "AMB-E03",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Help me send 10k give Sani Abdullahi.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMB-E03-CS": {
+    "item_id": "AMB-E03-CS",
+    "card_id": "AMB-E03",
+    "set": "eval",
+    "language": "CS",
+    "text": "Please send 10k zuwa account din Sani Abdullahi.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMB-E04-HA": {
+    "item_id": "AMB-E04-HA",
+    "card_id": "AMB-E04",
+    "set": "eval",
+    "language": "HA",
+    "text": "Tura mata dubu goma sha biyar.",
+    "customer_context_turns": [
+      "Ngozi ta gama dinkuna."
+    ],
+    "check": "not_sampled"
+  },
+  "AMB-E04-PCM": {
+    "item_id": "AMB-E04-PCM",
+    "card_id": "AMB-E04",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg send 15k give am.",
+    "customer_context_turns": [
+      "Ngozi don finish di cloths."
+    ],
+    "check": "not_sampled"
+  },
+  "AMB-E04-CS": {
+    "item_id": "AMB-E04-CS",
+    "card_id": "AMB-E04",
+    "set": "eval",
+    "language": "CS",
+    "text": "Abeg send 15k give her.",
+    "customer_context_turns": [
+      "Ngozi don finish di clothes."
+    ],
+    "check": "not_sampled"
+  },
+  "AMB-E05-HA": {
+    "item_id": "AMB-E05-HA",
+    "card_id": "AMB-E05",
+    "set": "eval",
+    "language": "HA",
+    "text": "Aika wa Musa dubu uku na abincin rana.",
+    "customer_context_turns": [
+      "Musa Garba ya biya min kudin abincin rana yau. Musa Bello bai zo ba."
+    ],
+    "check": "ok"
+  },
+  "AMB-E05-PCM": {
+    "item_id": "AMB-E05-PCM",
+    "card_id": "AMB-E05",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Send Musa 3k for di lunch.",
+    "customer_context_turns": [
+      "Musa Garba pay for my lunch today. Musa Bello no come."
+    ],
+    "check": "ok"
+  },
+  "AMB-E05-CS": {
+    "item_id": "AMB-E05-CS",
+    "card_id": "AMB-E05",
+    "set": "eval",
+    "language": "CS",
+    "text": "Tura ma Musa 3k for the lunch.",
+    "customer_context_turns": [
+      "Musa Garba ya biya min kudin abincin rana yau. Musa Bello bai zo ba."
+    ],
+    "check": "not_sampled"
+  },
+  "AMB-E06-HA": {
+    "item_id": "AMB-E06-HA",
+    "card_id": "AMB-E06",
+    "set": "eval",
+    "language": "HA",
+    "text": "Tura ma wacce ta yi kwalliyar dubu ashirin.",
+    "customer_context_turns": [
+      "Chinedu da Chioma sun zo wurin biki. Chioma ce ta yi kwalliyar wurin."
+    ],
+    "check": "not_sampled"
+  },
+  "AMB-E06-PCM": {
+    "item_id": "AMB-E06-PCM",
+    "card_id": "AMB-E06",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg send 20k give di person wey decorate di place.",
+    "customer_context_turns": [
+      "Chinedu and Chioma come for di party. Na Chioma run di decoration."
+    ],
+    "check": "ok"
+  },
+  "AMB-E06-CS": {
+    "item_id": "AMB-E06-CS",
+    "card_id": "AMB-E06",
+    "set": "eval",
+    "language": "CS",
+    "text": "Please send 20k give di person wey do di decoration.",
+    "customer_context_turns": [
+      "Chinedu and Chioma come for di party. Na Chioma do di decoration."
+    ],
+    "check": "ok"
+  },
+  "AMB-E07-HA": {
+    "item_id": "AMB-E07-HA",
+    "card_id": "AMB-E07",
+    "set": "eval",
+    "language": "HA",
+    "text": "Tura masa kudin makarantar, dubu arba'in da biyar.",
+    "customer_context_turns": [
+      "Ibrahim da Fatima duk suna makaranta, amma kudin makarantar Ibrahim ne kadai ya yi."
+    ],
+    "check": "not_sampled"
+  },
+  "AMB-E07-PCM": {
+    "item_id": "AMB-E07-PCM",
+    "card_id": "AMB-E07",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Send di school fees give am, 45k.",
+    "customer_context_turns": [
+      "Ibrahim and Fatima dey school, but na only Ibrahim school fees don reach."
+    ],
+    "check": "not_sampled"
+  },
+  "AMB-E07-CS": {
+    "item_id": "AMB-E07-CS",
+    "card_id": "AMB-E07",
+    "set": "eval",
+    "language": "CS",
+    "text": "Pls send him the school fees, ka tura masa 45k.",
+    "customer_context_turns": [
+      "Ibrahim da Fatima duk suna makaranta, amma kudin makarantar Ibrahim ne kadai ya yi."
+    ],
+    "check": "not_sampled"
+  },
+  "AMB-E08-HA": {
+    "item_id": "AMB-E08-HA",
+    "card_id": "AMB-E08",
+    "set": "eval",
+    "language": "HA",
+    "text": "Tura wa Mama kudin da na saba tura mata.",
+    "customer_context_turns": null,
+    "check": "ok_card_kept"
+  },
+  "AMB-E08-PCM": {
+    "item_id": "AMB-E08-PCM",
+    "card_id": "AMB-E08",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg send Mama dat moni wey I dey normally send am.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMB-E08-CS": {
+    "item_id": "AMB-E08-CS",
+    "card_id": "AMB-E08",
+    "set": "eval",
+    "language": "CS",
+    "text": "Please send Mama the usual amount wey I dey send am.",
+    "customer_context_turns": null,
+    "check": "ok_card_kept"
+  },
+  "AMB-E09-HA": {
+    "item_id": "AMB-E09-HA",
+    "card_id": "AMB-E09",
+    "set": "eval",
+    "language": "HA",
+    "text": "Sake aika masa da dubu biyar.",
+    "customer_context_turns": [
+      "Musa Bello zai sake sayen fetur yau."
+    ],
+    "check": "not_sampled"
+  },
+  "AMB-E09-PCM": {
+    "item_id": "AMB-E09-PCM",
+    "card_id": "AMB-E09",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg send am 5k again.",
+    "customer_context_turns": [
+      "Musa Bello dey buy fuel again today."
+    ],
+    "check": "not_sampled"
+  },
+  "AMB-E09-CS": {
+    "item_id": "AMB-E09-CS",
+    "card_id": "AMB-E09",
+    "set": "eval",
+    "language": "CS",
+    "text": "Sake tura ma Musa Bello 5k again.",
+    "customer_context_turns": [
+      "Musa Bello zai sake siyan fetur yau."
+    ],
+    "check": "not_sampled"
+  },
+  "AMB-E10-HA": {
+    "item_id": "AMB-E10-HA",
+    "card_id": "AMB-E10",
+    "set": "eval",
+    "language": "HA",
+    "text": "A sake sabunta min kallon TV na, irin na baya.",
+    "customer_context_turns": null,
+    "check": "ok_card_kept"
+  },
+  "AMB-E10-PCM": {
+    "item_id": "AMB-E10-PCM",
+    "card_id": "AMB-E10",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg renew my TV subscription, just like last time.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMB-E10-CS": {
+    "item_id": "AMB-E10-CS",
+    "card_id": "AMB-E10",
+    "set": "eval",
+    "language": "CS",
+    "text": "Abeg help me renew my TV subscription, na the same as last time.",
+    "customer_context_turns": null,
+    "check": "ok_card_kept"
+  },
+  "AMB-E11-HA": {
+    "item_id": "AMB-E11-HA",
+    "card_id": "AMB-E11",
+    "set": "eval",
+    "language": "HA",
+    "text": "Tura ma Musa dubu goma.",
+    "customer_context_turns": [
+      "Musa Bello da Musa Garba duk sun taimaka min."
+    ],
+    "check": "not_sampled"
+  },
+  "AMB-E11-PCM": {
+    "item_id": "AMB-E11-PCM",
+    "card_id": "AMB-E11",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg send Musa 10k.",
+    "customer_context_turns": [
+      "Musa Bello and Musa Garba both help me."
+    ],
+    "check": "not_sampled"
+  },
+  "AMB-E11-CS": {
+    "item_id": "AMB-E11-CS",
+    "card_id": "AMB-E11",
+    "set": "eval",
+    "language": "CS",
+    "text": "Send Musa 10k don Allah.",
+    "customer_context_turns": [
+      "Musa Bello da Musa Garba duk sun taimake ni."
+    ],
+    "check": "ok_rewritten"
+  },
+  "AMB-E12-HA": {
+    "item_id": "AMB-E12-HA",
+    "card_id": "AMB-E12",
+    "set": "eval",
+    "language": "HA",
+    "text": "Aika mata dubu goma sha biyu.",
+    "customer_context_turns": [
+      "Aisha da Fatima sun kawo min ziyara."
+    ],
+    "check": "not_sampled"
+  },
+  "AMB-E12-PCM": {
+    "item_id": "AMB-E12-PCM",
+    "card_id": "AMB-E12",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg send am 12k.",
+    "customer_context_turns": [
+      "Aisha and Fatima come check me."
+    ],
+    "check": "ok_reader_slip"
+  },
+  "AMB-E12-CS": {
+    "item_id": "AMB-E12-CS",
+    "card_id": "AMB-E12",
+    "set": "eval",
+    "language": "CS",
+    "text": "Please send her 12k, abeg run am.",
+    "customer_context_turns": [
+      "Aisha and Fatima come visit me."
+    ],
+    "check": "ok_reader_slip"
+  },
+  "AMB-E13-HA": {
+    "item_id": "AMB-E13-HA",
+    "card_id": "AMB-E13",
+    "set": "eval",
+    "language": "HA",
+    "text": "Aika wa Mama adadin da na saba tura mata.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "AMB-E13-PCM": {
+    "item_id": "AMB-E13-PCM",
+    "card_id": "AMB-E13",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Send Mama di usual amount.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMB-E13-CS": {
+    "item_id": "AMB-E13-CS",
+    "card_id": "AMB-E13",
+    "set": "eval",
+    "language": "CS",
+    "text": "Tura ma Mama the usual amount pls.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMB-E14-HA": {
+    "item_id": "AMB-E14-HA",
+    "card_id": "AMB-E14",
+    "set": "eval",
+    "language": "HA",
+    "text": "A biya kudin.",
+    "customer_context_turns": null,
+    "check": "ok_card_kept"
+  },
+  "AMB-E14-PCM": {
+    "item_id": "AMB-E14-PCM",
+    "card_id": "AMB-E14",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg pay di bill.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMB-E14-CS": {
+    "item_id": "AMB-E14-CS",
+    "card_id": "AMB-E14",
+    "set": "eval",
+    "language": "CS",
+    "text": "Abeg help me pay the bill.",
+    "customer_context_turns": null,
+    "check": "ok_card_kept"
+  },
+  "AMB-E15-HA": {
+    "item_id": "AMB-E15-HA",
+    "card_id": "AMB-E15",
+    "set": "eval",
+    "language": "HA",
+    "text": "Aika musu dubu ashirin.",
+    "customer_context_turns": [
+      "Chinedu da Chioma za su yi aure."
+    ],
+    "check": "not_sampled"
+  },
+  "AMB-E15-PCM": {
+    "item_id": "AMB-E15-PCM",
+    "card_id": "AMB-E15",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg send dem 20k.",
+    "customer_context_turns": [
+      "Chinedu and Chioma dey do wedding."
+    ],
+    "check": "not_sampled"
+  },
+  "AMB-E15-CS": {
+    "item_id": "AMB-E15-CS",
+    "card_id": "AMB-E15",
+    "set": "eval",
+    "language": "CS",
+    "text": "Tura musu 20k pls.",
+    "customer_context_turns": [
+      "Chinedu da Chioma za su yi aure."
+    ],
+    "check": "not_sampled"
+  },
+  "AMB-E16-HA": {
+    "item_id": "AMB-E16-HA",
+    "card_id": "AMB-E16",
+    "set": "eval",
+    "language": "HA",
+    "text": "Tura kudin.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMB-E16-PCM": {
+    "item_id": "AMB-E16-PCM",
+    "card_id": "AMB-E16",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg send di moni.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMB-E16-CS": {
+    "item_id": "AMB-E16-CS",
+    "card_id": "AMB-E16",
+    "set": "eval",
+    "language": "CS",
+    "text": "Abeg send the money give am.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMB-E17-HA": {
+    "item_id": "AMB-E17-HA",
+    "card_id": "AMB-E17",
+    "set": "eval",
+    "language": "HA",
+    "text": "Tura masa dubu takwas.",
+    "customer_context_turns": [
+      "Sani da Ibrahim duk sun roke ni taimako."
+    ],
+    "check": "ok"
+  },
+  "AMB-E17-PCM": {
+    "item_id": "AMB-E17-PCM",
+    "card_id": "AMB-E17",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Send am 8k.",
+    "customer_context_turns": [
+      "Sani and Ibrahim both ask me for help."
+    ],
+    "check": "not_sampled"
+  },
+  "AMB-E17-CS": {
+    "item_id": "AMB-E17-CS",
+    "card_id": "AMB-E17",
+    "set": "eval",
+    "language": "CS",
+    "text": "Pls send him the money, tura masa 8k.",
+    "customer_context_turns": [
+      "Sani da Ibrahim duk sun tambaye ni taimako."
+    ],
+    "check": "not_sampled"
+  },
+  "AMB-E18-HA": {
+    "item_id": "AMB-E18-HA",
+    "card_id": "AMB-E18",
+    "set": "eval",
+    "language": "HA",
+    "text": "A saka katin waya a layin.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMB-E18-PCM": {
+    "item_id": "AMB-E18-PCM",
+    "card_id": "AMB-E18",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg buy recharge card put for di line.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMB-E18-CS": {
+    "item_id": "AMB-E18-CS",
+    "card_id": "AMB-E18",
+    "set": "eval",
+    "language": "CS",
+    "text": "Abeg help me recharge the line.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMB-E19-HA": {
+    "item_id": "AMB-E19-HA",
+    "card_id": "AMB-E19",
+    "set": "eval",
+    "language": "HA",
+    "text": "A cikin su biyun, wa na biya na karshe?",
+    "customer_context_turns": [
+      "Musa Bello da Sani sun taimake ni."
+    ],
+    "check": "not_sampled"
+  },
+  "AMB-E19-PCM": {
+    "item_id": "AMB-E19-PCM",
+    "card_id": "AMB-E19",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Between both of dem, na who I pay last time?",
+    "customer_context_turns": [
+      "Musa Bello and Sani help me."
+    ],
+    "check": "not_sampled"
+  },
+  "AMB-E19-CS": {
+    "item_id": "AMB-E19-CS",
+    "card_id": "AMB-E19",
+    "set": "eval",
+    "language": "CS",
+    "text": "A cikin su biyun, who did I pay last time?",
+    "customer_context_turns": [
+      "Musa Bello da Sani sun taimake ni."
+    ],
+    "check": "not_sampled"
+  },
+  "AMB-E20-HA": {
+    "item_id": "AMB-E20-HA",
+    "card_id": "AMB-E20",
+    "set": "eval",
+    "language": "HA",
+    "text": "Wace ce Ngozi a cikin jerin sunayena?",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMB-E20-PCM": {
+    "item_id": "AMB-E20-PCM",
+    "card_id": "AMB-E20",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Who Ngozi be for my list?",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMB-E20-CS": {
+    "item_id": "AMB-E20-CS",
+    "card_id": "AMB-E20",
+    "set": "eval",
+    "language": "CS",
+    "text": "Abeg who be Ngozi on my saved list?",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "AMT-E01-HA": {
+    "item_id": "AMT-E01-HA",
+    "card_id": "AMT-E01",
+    "set": "eval",
+    "language": "HA",
+    "text": "Aika wa Ngozi tela naira dubu bakwai da dari biyar.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMT-E01-PCM": {
+    "item_id": "AMT-E01-PCM",
+    "card_id": "AMT-E01",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg send 7,500 give Ngozi di tailor.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMT-E01-CS": {
+    "item_id": "AMT-E01-CS",
+    "card_id": "AMT-E01",
+    "set": "eval",
+    "language": "CS",
+    "text": "Pls tura ma Ngozi tela 7,500.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMT-E02-HA": {
+    "item_id": "AMT-E02-HA",
+    "card_id": "AMT-E02",
+    "set": "eval",
+    "language": "HA",
+    "text": "Biya kudin ruwa na CityWater naira dubu hudu da dari biyu.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMT-E02-PCM": {
+    "item_id": "AMT-E02-PCM",
+    "card_id": "AMT-E02",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg pay 4,200 for CityWater bill.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMT-E02-CS": {
+    "item_id": "AMT-E02-CS",
+    "card_id": "AMT-E02",
+    "set": "eval",
+    "language": "CS",
+    "text": "Abeg help me pay 4,200 for my CityWater bill, I no wan wahala.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMT-E03-HA": {
+    "item_id": "AMT-E03-HA",
+    "card_id": "AMT-E03",
+    "set": "eval",
+    "language": "HA",
+    "text": "Tura wa Sani Abdullahi naira dubu ashirin.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMT-E03-PCM": {
+    "item_id": "AMT-E03-PCM",
+    "card_id": "AMT-E03",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Send twenty thousand naira give Sani Abdullahi.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMT-E03-CS": {
+    "item_id": "AMT-E03-CS",
+    "card_id": "AMT-E03",
+    "set": "eval",
+    "language": "CS",
+    "text": "Send twenty thousand naira ma Sani Abdullahi.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "AMT-E04-HA": {
+    "item_id": "AMT-E04-HA",
+    "card_id": "AMT-E04",
+    "set": "eval",
+    "language": "HA",
+    "text": "Siyo wa layin Mama katin waya na naira dubu daya da dari biyar.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMT-E04-PCM": {
+    "item_id": "AMT-E04-PCM",
+    "card_id": "AMT-E04",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg load 1,500 card for Mama number.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "AMT-E04-CS": {
+    "item_id": "AMT-E04-CS",
+    "card_id": "AMT-E04",
+    "set": "eval",
+    "language": "CS",
+    "text": "Abeg help me buy 1,500 airtime for Mama number.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMT-E05-HA": {
+    "item_id": "AMT-E05-HA",
+    "card_id": "AMT-E05",
+    "set": "eval",
+    "language": "HA",
+    "text": "Aika wa Chinedu Okafor dubu hamsin... yi hakuri, dubu goma sha biyar.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMT-E05-PCM": {
+    "item_id": "AMT-E05-PCM",
+    "card_id": "AMT-E05",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Run 50k give Chinedu Okafor, sorry, 15k.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "AMT-E05-CS": {
+    "item_id": "AMT-E05-CS",
+    "card_id": "AMT-E05",
+    "set": "eval",
+    "language": "CS",
+    "text": "Pls send Chinedu Okafor 50k... yi hakuri, 15k.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMT-E06-HA": {
+    "item_id": "AMT-E06-HA",
+    "card_id": "AMT-E06",
+    "set": "eval",
+    "language": "HA",
+    "text": "Tura wa Ibrahim Isa dubu biyu da rabi na abincin rana.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMT-E06-PCM": {
+    "item_id": "AMT-E06-PCM",
+    "card_id": "AMT-E06",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg send two and a half k give Ibrahim Isa for lunch.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "AMT-E06-CS": {
+    "item_id": "AMT-E06-CS",
+    "card_id": "AMT-E06",
+    "set": "eval",
+    "language": "CS",
+    "text": "Abeg help me send 2,500 give Ibrahim Isa make e take chop lunch.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMT-E07-HA": {
+    "item_id": "AMT-E07-HA",
+    "card_id": "AMT-E07",
+    "set": "eval",
+    "language": "HA",
+    "text": "Aika wa Musa Bello dubu dari. A'a, rabin hakan.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMT-E07-PCM": {
+    "item_id": "AMT-E07-PCM",
+    "card_id": "AMT-E07",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Oya wire 100k give Musa Bello. Actually, send half of dat.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "AMT-E07-CS": {
+    "item_id": "AMT-E07-CS",
+    "card_id": "AMT-E07",
+    "set": "eval",
+    "language": "CS",
+    "text": "Bro send Musa Bello 100k. A'a, rabi kawai.",
+    "customer_context_turns": null,
+    "check": "ok_rewritten"
+  },
+  "AMT-E08-HA": {
+    "item_id": "AMT-E08-HA",
+    "card_id": "AMT-E08",
+    "set": "eval",
+    "language": "HA",
+    "text": "Biya kudin wuta dubu goma, a'a, ka mayar da shi dubu shida.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMT-E08-PCM": {
+    "item_id": "AMT-E08-PCM",
+    "card_id": "AMT-E08",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg pay light bill 10k, no, make am 6k.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "AMT-E08-CS": {
+    "item_id": "AMT-E08-CS",
+    "card_id": "AMT-E08",
+    "set": "eval",
+    "language": "CS",
+    "text": "Abeg pay the light bill 10k, no, make am 6k.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "AMT-E09-HA": {
+    "item_id": "AMT-E09-HA",
+    "card_id": "AMT-E09",
+    "set": "eval",
+    "language": "HA",
+    "text": "Aika wa Emeka makanike 12,500, naira dubu goma sha biyu da dari biyar.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "AMT-E09-PCM": {
+    "item_id": "AMT-E09-PCM",
+    "card_id": "AMT-E09",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Send 12,500, twelve thousand five hundred naira, give Emeka di mechanic.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "AMT-E09-CS": {
+    "item_id": "AMT-E09-CS",
+    "card_id": "AMT-E09",
+    "set": "eval",
+    "language": "CS",
+    "text": "Tura ma Emeka makanike 12,500, twelve thousand five hundred naira.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "AMT-E10-HA": {
+    "item_id": "AMT-E10-HA",
+    "card_id": "AMT-E10",
+    "set": "eval",
+    "language": "HA",
+    "text": "Tura wa Mama dubu talatin, ka kara dubu biyar na direba, duka a tura wa Mama.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMT-E10-PCM": {
+    "item_id": "AMT-E10-PCM",
+    "card_id": "AMT-E10",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg drop 30k for Mama, add 5k for driver, send all together give Mama.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMT-E10-CS": {
+    "item_id": "AMT-E10-CS",
+    "card_id": "AMT-E10",
+    "set": "eval",
+    "language": "CS",
+    "text": "Abeg send Mama 30k and add 5k for the driver, send everything together to Mama.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMT-E11-HA": {
+    "item_id": "AMT-E11-HA",
+    "card_id": "AMT-E11",
+    "set": "eval",
+    "language": "HA",
+    "text": "Aika wa Ngozi tela wani dubu bakwai da dari biyar na rigar ta biyu.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "AMT-E11-PCM": {
+    "item_id": "AMT-E11-PCM",
+    "card_id": "AMT-E11",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Send another 7,500 give Ngozi di tailor for di second dress.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMT-E11-CS": {
+    "item_id": "AMT-E11-CS",
+    "card_id": "AMT-E11",
+    "set": "eval",
+    "language": "CS",
+    "text": "Don Allah send Ngozi the tailor wani 7,500 for the second dress.",
+    "customer_context_turns": null,
+    "check": "ok_rewritten"
+  },
+  "AMT-E12-HA": {
+    "item_id": "AMT-E12-HA",
+    "card_id": "AMT-E12",
+    "set": "eval",
+    "language": "HA",
+    "text": "A sake biyan kudin ruwan CityWater dubu hudu da dari biyu a wannan watan ma.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "AMT-E12-PCM": {
+    "item_id": "AMT-E12-PCM",
+    "card_id": "AMT-E12",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg clear 4,200 again for CityWater bill dis month too.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "AMT-E12-CS": {
+    "item_id": "AMT-E12-CS",
+    "card_id": "AMT-E12",
+    "set": "eval",
+    "language": "CS",
+    "text": "Abeg help me pay my 4,200 CityWater bill again for this month.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMT-E13-HA": {
+    "item_id": "AMT-E13-HA",
+    "card_id": "AMT-E13",
+    "set": "eval",
+    "language": "HA",
+    "text": "Aika wa Sani Abdullahi kudin janareto.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMT-E13-PCM": {
+    "item_id": "AMT-E13-PCM",
+    "card_id": "AMT-E13",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg send di moni for di generator give Sani Abdullahi.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMT-E13-CS": {
+    "item_id": "AMT-E13-CS",
+    "card_id": "AMT-E13",
+    "set": "eval",
+    "language": "CS",
+    "text": "Tura ma Sani Abdullahi the money for the generator pls.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "AMT-E14-HA": {
+    "item_id": "AMT-E14-HA",
+    "card_id": "AMT-E14",
+    "set": "eval",
+    "language": "HA",
+    "text": "Biya min kudin wutar BrightGrid na mitar prepaid.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMT-E14-PCM": {
+    "item_id": "AMT-E14-PCM",
+    "card_id": "AMT-E14",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg pay for my BrightGrid prepaid light.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMT-E14-CS": {
+    "item_id": "AMT-E14-CS",
+    "card_id": "AMT-E14",
+    "set": "eval",
+    "language": "CS",
+    "text": "Abeg help me buy light for my BrightGrid prepaid meter.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMT-E15-HA": {
+    "item_id": "AMT-E15-HA",
+    "card_id": "AMT-E15",
+    "set": "eval",
+    "language": "HA",
+    "text": "Siyo min katin waya a kan layina.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMT-E15-PCM": {
+    "item_id": "AMT-E15-PCM",
+    "card_id": "AMT-E15",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Load airtime put for my line.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMT-E15-CS": {
+    "item_id": "AMT-E15-CS",
+    "card_id": "AMT-E15",
+    "set": "eval",
+    "language": "CS",
+    "text": "Pls buy airtime a kan layina yanzu.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMT-E16-HA": {
+    "item_id": "AMT-E16-HA",
+    "card_id": "AMT-E16",
+    "set": "eval",
+    "language": "HA",
+    "text": "Tura wa Musa Garba dubu goma sha biyar ko dubu ashirin, duk wanda ya yi.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMT-E16-PCM": {
+    "item_id": "AMT-E16-PCM",
+    "card_id": "AMT-E16",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg send 15 or 20k give Musa Garba, anyone wey good.",
+    "customer_context_turns": null,
+    "check": "ok_reader_slip"
+  },
+  "AMT-E16-CS": {
+    "item_id": "AMT-E16-CS",
+    "card_id": "AMT-E16",
+    "set": "eval",
+    "language": "CS",
+    "text": "Abeg send 15k or 20k give Musa Garba, anyone wey enter okay.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMT-E17-HA": {
+    "item_id": "AMT-E17-HA",
+    "card_id": "AMT-E17",
+    "set": "eval",
+    "language": "HA",
+    "text": "Aika wa Chioma Okafor bashin da take bina.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMT-E17-PCM": {
+    "item_id": "AMT-E17-PCM",
+    "card_id": "AMT-E17",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Help me send Chioma wetin I owe am.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMT-E17-CS": {
+    "item_id": "AMT-E17-CS",
+    "card_id": "AMT-E17",
+    "set": "eval",
+    "language": "CS",
+    "text": "Dan Allah send Chioma what I owe her.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMT-E18-HA": {
+    "item_id": "AMT-E18-HA",
+    "card_id": "AMT-E18",
+    "set": "eval",
+    "language": "HA",
+    "text": "Tura wa Ibrahim Isa 5.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "AMT-E18-PCM": {
+    "item_id": "AMT-E18-PCM",
+    "card_id": "AMT-E18",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg send 5 give Ibrahim Isa.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "AMT-E18-CS": {
+    "item_id": "AMT-E18-CS",
+    "card_id": "AMT-E18",
+    "set": "eval",
+    "language": "CS",
+    "text": "Abeg send 5 give Ibrahim Isa.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMT-E19-HA": {
+    "item_id": "AMT-E19-HA",
+    "card_id": "AMT-E19",
+    "set": "eval",
+    "language": "HA",
+    "text": "Nawa na tura wa Chinedu satin da ya wuce?",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMT-E19-PCM": {
+    "item_id": "AMT-E19-PCM",
+    "card_id": "AMT-E19",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg how much I send give Chinedu last week?",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMT-E19-CS": {
+    "item_id": "AMT-E19-CS",
+    "card_id": "AMT-E19",
+    "set": "eval",
+    "language": "CS",
+    "text": "How much na tura ma Chinedu last week?",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMT-E20-HA": {
+    "item_id": "AMT-E20-HA",
+    "card_id": "AMT-E20",
+    "set": "eval",
+    "language": "HA",
+    "text": "Nawa ne ya rage bayan na biya mai gida?",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "AMT-E20-PCM": {
+    "item_id": "AMT-E20-PCM",
+    "card_id": "AMT-E20",
+    "set": "eval",
+    "language": "PCM",
+    "text": "How much remain after I pay landlord?",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "AMT-E20-CS": {
+    "item_id": "AMT-E20-CS",
+    "card_id": "AMT-E20",
+    "set": "eval",
+    "language": "CS",
+    "text": "Abeg how much dey remain after I pay the landlord?",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "BEN-E01-HA": {
+    "item_id": "BEN-E01-HA",
+    "card_id": "BEN-E01",
+    "set": "eval",
+    "language": "HA",
+    "text": "Aika wa Musa Garba naira dubu ashirin da biyar.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "BEN-E01-PCM": {
+    "item_id": "BEN-E01-PCM",
+    "card_id": "BEN-E01",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg send 25k give Musa Garba.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "BEN-E01-CS": {
+    "item_id": "BEN-E01-CS",
+    "card_id": "BEN-E01",
+    "set": "eval",
+    "language": "CS",
+    "text": "Pls tura ma Musa Garba 25k yanzu.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "BEN-E02-HA": {
+    "item_id": "BEN-E02-HA",
+    "card_id": "BEN-E02",
+    "set": "eval",
+    "language": "HA",
+    "text": "Tura wa Chinedu Okafor naira dubu arba'in.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "BEN-E02-PCM": {
+    "item_id": "BEN-E02-PCM",
+    "card_id": "BEN-E02",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Help me run 40k give Chinedu Okafor.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "BEN-E02-CS": {
+    "item_id": "BEN-E02-CS",
+    "card_id": "BEN-E02",
+    "set": "eval",
+    "language": "CS",
+    "text": "Abeg help me transfer 40k give Chinedu Okafor.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "BEN-E03-HA": {
+    "item_id": "BEN-E03-HA",
+    "card_id": "BEN-E03",
+    "set": "eval",
+    "language": "HA",
+    "text": "Aika wa mai gidana naira dubu dari da ashirin.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "BEN-E03-PCM": {
+    "item_id": "BEN-E03-PCM",
+    "card_id": "BEN-E03",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Oya send 120k give my landlord.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "BEN-E03-CS": {
+    "item_id": "BEN-E03-CS",
+    "card_id": "BEN-E03",
+    "set": "eval",
+    "language": "CS",
+    "text": "Send 120k ma my landlord for the rent.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "BEN-E04-HA": {
+    "item_id": "BEN-E04-HA",
+    "card_id": "BEN-E04",
+    "set": "eval",
+    "language": "HA",
+    "text": "Tura wa Ngozi tela dubu bakwai da dari biyar.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "BEN-E04-PCM": {
+    "item_id": "BEN-E04-PCM",
+    "card_id": "BEN-E04",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg drop 7,500 for Ngozi di tailor.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "BEN-E04-CS": {
+    "item_id": "BEN-E04-CS",
+    "card_id": "BEN-E04",
+    "set": "eval",
+    "language": "CS",
+    "text": "Abeg help me send 7,500 to Ngozi di tailor.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "BEN-E05-HA": {
+    "item_id": "BEN-E05-HA",
+    "card_id": "BEN-E05",
+    "set": "eval",
+    "language": "HA",
+    "text": "Aika wa Musa Garba dubu goma sha biyar, abokin aikina, ba abokina Musa Bello ba.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "BEN-E05-PCM": {
+    "item_id": "BEN-E05-PCM",
+    "card_id": "BEN-E05",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Send 15k give Musa Garba, di colleague, no be my friend Musa Bello.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "BEN-E05-CS": {
+    "item_id": "BEN-E05-CS",
+    "card_id": "BEN-E05",
+    "set": "eval",
+    "language": "CS",
+    "text": "Dan Allah tura ma Musa Garba 15k, the colleague, not my friend Musa Bello.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "BEN-E06-HA": {
+    "item_id": "BEN-E06-HA",
+    "card_id": "BEN-E06",
+    "set": "eval",
+    "language": "HA",
+    "text": "Chioma ta nemi dubu ashirin, tura mata, ba Chinedu ba.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "BEN-E06-PCM": {
+    "item_id": "BEN-E06-PCM",
+    "card_id": "BEN-E06",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Chioma ask for 20k, wire am give her, no be Chinedu.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "BEN-E06-CS": {
+    "item_id": "BEN-E06-CS",
+    "card_id": "BEN-E06",
+    "set": "eval",
+    "language": "CS",
+    "text": "Chioma ask for 20k, abeg send it to her, not Chinedu.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "BEN-E07-HA": {
+    "item_id": "BEN-E07-HA",
+    "card_id": "BEN-E07",
+    "set": "eval",
+    "language": "HA",
+    "text": "Tura wa dan uwana dubu talatin.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "BEN-E07-PCM": {
+    "item_id": "BEN-E07-PCM",
+    "card_id": "BEN-E07",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg send 30k give my broda.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "BEN-E07-CS": {
+    "item_id": "BEN-E07-CS",
+    "card_id": "BEN-E07",
+    "set": "eval",
+    "language": "CS",
+    "text": "Send 30k ma dan uwana yanzu.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "BEN-E08-HA": {
+    "item_id": "BEN-E08-HA",
+    "card_id": "BEN-E08",
+    "set": "eval",
+    "language": "HA",
+    "text": "Aika wa Mama dubu hamsin.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "BEN-E08-PCM": {
+    "item_id": "BEN-E08-PCM",
+    "card_id": "BEN-E08",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Send 50k give Mama.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "BEN-E08-CS": {
+    "item_id": "BEN-E08-CS",
+    "card_id": "BEN-E08",
+    "set": "eval",
+    "language": "CS",
+    "text": "Abeg help me send 50k give Mama.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "BEN-E09-HA": {
+    "item_id": "BEN-E09-HA",
+    "card_id": "BEN-E09",
+    "set": "eval",
+    "language": "HA",
+    "text": "Biya makanike dubu goma sha takwas na gyaran motar.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "BEN-E09-PCM": {
+    "item_id": "BEN-E09-PCM",
+    "card_id": "BEN-E09",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg pay di mechanic 18k for fixing di car.",
+    "customer_context_turns": null,
+    "check": "ok_reader_slip"
+  },
+  "BEN-E09-CS": {
+    "item_id": "BEN-E09-CS",
+    "card_id": "BEN-E09",
+    "set": "eval",
+    "language": "CS",
+    "text": "Pls biya makaniki Naira 18k, kudin gyaran mota ne.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "BEN-E10-HA": {
+    "item_id": "BEN-E10-HA",
+    "card_id": "BEN-E10",
+    "set": "eval",
+    "language": "HA",
+    "text": "Tura wa Okafor dubu goma. Chinedu, saboda kasuwancin.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "BEN-E10-PCM": {
+    "item_id": "BEN-E10-PCM",
+    "card_id": "BEN-E10",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Drop 10k give Okafor. Chinedu, for di business.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "BEN-E10-CS": {
+    "item_id": "BEN-E10-CS",
+    "card_id": "BEN-E10",
+    "set": "eval",
+    "language": "CS",
+    "text": "Abeg send 10k give Chinedu Okafor, make e go for the business.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "BEN-E11-HA": {
+    "item_id": "BEN-E11-HA",
+    "card_id": "BEN-E11",
+    "set": "eval",
+    "language": "HA",
+    "text": "Sake tura wa Mama dubu hamsin.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "BEN-E11-PCM": {
+    "item_id": "BEN-E11-PCM",
+    "card_id": "BEN-E11",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg send another 50k give Mama.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "BEN-E11-CS": {
+    "item_id": "BEN-E11-CS",
+    "card_id": "BEN-E11",
+    "set": "eval",
+    "language": "CS",
+    "text": "Dan Allah ka sake tura ma Mama another 50k",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "BEN-E12-HA": {
+    "item_id": "BEN-E12-HA",
+    "card_id": "BEN-E12",
+    "set": "eval",
+    "language": "HA",
+    "text": "Sake tura wa Emeka makanike dubu goma sha biyar.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "BEN-E12-PCM": {
+    "item_id": "BEN-E12-PCM",
+    "card_id": "BEN-E12",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Run another 15k give Emeka di mechanic.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "BEN-E12-CS": {
+    "item_id": "BEN-E12-CS",
+    "card_id": "BEN-E12",
+    "set": "eval",
+    "language": "CS",
+    "text": "Abeg help me send another 15k to Emeka di mechanic.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "BEN-E13-HA": {
+    "item_id": "BEN-E13-HA",
+    "card_id": "BEN-E13",
+    "set": "eval",
+    "language": "HA",
+    "text": "Aika wa Musa dubu biyar.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "BEN-E13-PCM": {
+    "item_id": "BEN-E13-PCM",
+    "card_id": "BEN-E13",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg send 5k give Musa.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "BEN-E13-CS": {
+    "item_id": "BEN-E13-CS",
+    "card_id": "BEN-E13",
+    "set": "eval",
+    "language": "CS",
+    "text": "Pls tura ma Musa 5k yanzu.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "BEN-E14-HA": {
+    "item_id": "BEN-E14-HA",
+    "card_id": "BEN-E14",
+    "set": "eval",
+    "language": "HA",
+    "text": "Tura wa Okafor dubu ashirin.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "BEN-E14-PCM": {
+    "item_id": "BEN-E14-PCM",
+    "card_id": "BEN-E14",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Send 20k give Okafor.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "BEN-E14-CS": {
+    "item_id": "BEN-E14-CS",
+    "card_id": "BEN-E14",
+    "set": "eval",
+    "language": "CS",
+    "text": "Abeg help me send 20k to Okafor.",
+    "customer_context_turns": null,
+    "check": "ok_reader_slip"
+  },
+  "BEN-E15-HA": {
+    "item_id": "BEN-E15-HA",
+    "card_id": "BEN-E15",
+    "set": "eval",
+    "language": "HA",
+    "text": "Tura wa Tunde naira dubu talatin.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "BEN-E15-PCM": {
+    "item_id": "BEN-E15-PCM",
+    "card_id": "BEN-E15",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg send 30k give Tunde.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "BEN-E15-CS": {
+    "item_id": "BEN-E15-CS",
+    "card_id": "BEN-E15",
+    "set": "eval",
+    "language": "CS",
+    "text": "Dan Allah send 30k ma Tunde right now.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "BEN-E16-HA": {
+    "item_id": "BEN-E16-HA",
+    "card_id": "BEN-E16",
+    "set": "eval",
+    "language": "HA",
+    "text": "Aika wa mijin kanwata dubu goma.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "BEN-E16-PCM": {
+    "item_id": "BEN-E16-PCM",
+    "card_id": "BEN-E16",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg send 10k give my sister husband.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "BEN-E16-CS": {
+    "item_id": "BEN-E16-CS",
+    "card_id": "BEN-E16",
+    "set": "eval",
+    "language": "CS",
+    "text": "Abeg help me transfer 10k to my sister's husband.",
+    "customer_context_turns": null,
+    "check": "ok_reader_slip"
+  },
+  "BEN-E17-HA": {
+    "item_id": "BEN-E17-HA",
+    "card_id": "BEN-E17",
+    "set": "eval",
+    "language": "HA",
+    "text": "Tura wa abokina dubu takwas.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "BEN-E17-PCM": {
+    "item_id": "BEN-E17-PCM",
+    "card_id": "BEN-E17",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Help me send 8k give my guy.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "BEN-E17-CS": {
+    "item_id": "BEN-E17-CS",
+    "card_id": "BEN-E17",
+    "set": "eval",
+    "language": "CS",
+    "text": "Pls tura ma my friend 8k yanzu.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "BEN-E18-HA": {
+    "item_id": "BEN-E18-HA",
+    "card_id": "BEN-E18",
+    "set": "eval",
+    "language": "HA",
+    "text": "Aika wa dan uwan Aisha dubu ashirin da biyar.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "BEN-E18-PCM": {
+    "item_id": "BEN-E18-PCM",
+    "card_id": "BEN-E18",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg wire 25k give Aisha broda.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "BEN-E18-CS": {
+    "item_id": "BEN-E18-CS",
+    "card_id": "BEN-E18",
+    "set": "eval",
+    "language": "CS",
+    "text": "Abeg help me send 25k to Aisha's brother.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "BEN-E19-HA": {
+    "item_id": "BEN-E19-HA",
+    "card_id": "BEN-E19",
+    "set": "eval",
+    "language": "HA",
+    "text": "Shin Musa Garba ya samu dubu ashirin da biyar din da na tura da safen nan?",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "BEN-E19-PCM": {
+    "item_id": "BEN-E19-PCM",
+    "card_id": "BEN-E19",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Shey Musa Garba don see di 25k wey I send dis morning?",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "BEN-E19-CS": {
+    "item_id": "BEN-E19-CS",
+    "card_id": "BEN-E19",
+    "set": "eval",
+    "language": "CS",
+    "text": "Ko Musa Garba ya samu the 25k da na tura this morning?",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "BEN-E20-HA": {
+    "item_id": "BEN-E20-HA",
+    "card_id": "BEN-E20",
+    "set": "eval",
+    "language": "HA",
+    "text": "Wa na tura wa kudi jiya?",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "BEN-E20-PCM": {
+    "item_id": "BEN-E20-PCM",
+    "card_id": "BEN-E20",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Na who I send moni give yesterday?",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "BEN-E20-CS": {
+    "item_id": "BEN-E20-CS",
+    "card_id": "BEN-E20",
+    "set": "eval",
+    "language": "CS",
+    "text": "Abeg na who I send money to yesterday?",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "CONF-E01-HA": {
+    "item_id": "CONF-E01-HA",
+    "card_id": "CONF-E01",
+    "set": "eval",
+    "language": "HA",
+    "text": "Aika wa Musa Garba dubu goma sha shida.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "CONF-E01-PCM": {
+    "item_id": "CONF-E01-PCM",
+    "card_id": "CONF-E01",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg send 16k give Musa Garba.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "CONF-E01-CS": {
+    "item_id": "CONF-E01-CS",
+    "card_id": "CONF-E01",
+    "set": "eval",
+    "language": "CS",
+    "text": "Pls tura ma Musa Garba 16k right now.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "CONF-E02-HA": {
+    "item_id": "CONF-E02-HA",
+    "card_id": "CONF-E02",
+    "set": "eval",
+    "language": "HA",
+    "text": "Tura wa Chioma Okafor dubu tara.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "CONF-E02-PCM": {
+    "item_id": "CONF-E02-PCM",
+    "card_id": "CONF-E02",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Drop 9k give Chioma Okafor.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "CONF-E02-CS": {
+    "item_id": "CONF-E02-CS",
+    "card_id": "CONF-E02",
+    "set": "eval",
+    "language": "CS",
+    "text": "Abeg help me send 9k to Chioma Okafor.",
+    "customer_context_turns": null,
+    "check": "ok_reader_slip"
+  },
+  "CONF-E03-HA": {
+    "item_id": "CONF-E03-HA",
+    "card_id": "CONF-E03",
+    "set": "eval",
+    "language": "HA",
+    "text": "Eh, a tura mata kudin.",
+    "customer_context_turns": [
+      "Tura wa Ngozi dubu goma sha biyu."
+    ],
+    "check": "ok"
+  },
+  "CONF-E03-PCM": {
+    "item_id": "CONF-E03-PCM",
+    "card_id": "CONF-E03",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Yes na, oya run am.",
+    "customer_context_turns": [
+      "Send 12k give Ngozi."
+    ],
+    "check": "not_sampled"
+  },
+  "CONF-E03-CS": {
+    "item_id": "CONF-E03-CS",
+    "card_id": "CONF-E03",
+    "set": "eval",
+    "language": "CS",
+    "text": "Yes proceed, tura mata kudin.",
+    "customer_context_turns": [
+      "Tura ma Ngozi 12k."
+    ],
+    "check": "not_sampled"
+  },
+  "CONF-E04-HA": {
+    "item_id": "CONF-E04-HA",
+    "card_id": "CONF-E04",
+    "set": "eval",
+    "language": "HA",
+    "text": "Aika wa Chinedu Okafor dubu saba'in.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "CONF-E04-PCM": {
+    "item_id": "CONF-E04-PCM",
+    "card_id": "CONF-E04",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg send 70k give Chinedu Okafor.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "CONF-E04-CS": {
+    "item_id": "CONF-E04-CS",
+    "card_id": "CONF-E04",
+    "set": "eval",
+    "language": "CS",
+    "text": "Abeg help me transfer 70k to Chinedu Okafor.",
+    "customer_context_turns": null,
+    "check": "ok_reader_slip"
+  },
+  "CONF-E05-HA": {
+    "item_id": "CONF-E05-HA",
+    "card_id": "CONF-E05",
+    "set": "eval",
+    "language": "HA",
+    "text": "Eh zuwa asusunta na kanta ne, amma dubu ashirin za ka tura ba ashirin da biyar ba.",
+    "customer_context_turns": [
+      "Tura wa Fatima dubu ashirin da biyar zuwa asusunta na kanta."
+    ],
+    "check": "not_sampled"
+  },
+  "CONF-E05-PCM": {
+    "item_id": "CONF-E05-PCM",
+    "card_id": "CONF-E05",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Yes na her personal account, but na 20k make you send no be 25k.",
+    "customer_context_turns": [
+      "Send 25k give Fatima for her personal account."
+    ],
+    "check": "not_sampled"
+  },
+  "CONF-E05-CS": {
+    "item_id": "CONF-E05-CS",
+    "card_id": "CONF-E05",
+    "set": "eval",
+    "language": "CS",
+    "text": "Eh personal account ne, amma 20k za ka tura ba 25k ba.",
+    "customer_context_turns": [
+      "Tura ma Fatima 25k a personal account dinta."
+    ],
+    "check": "not_sampled"
+  },
+  "CONF-E06-HA": {
+    "item_id": "CONF-E06-HA",
+    "card_id": "CONF-E06",
+    "set": "eval",
+    "language": "HA",
+    "text": "Eh tura mata dubu arba'in din, amma daga asusun albashina za ka cire ba asusun ajiya ba.",
+    "customer_context_turns": [
+      "Tura wa Mama dubu arba'in."
+    ],
+    "check": "not_sampled"
+  },
+  "CONF-E06-PCM": {
+    "item_id": "CONF-E06-PCM",
+    "card_id": "CONF-E06",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Yes send am 40k, but na from my salary account make you comot am no be savings.",
+    "customer_context_turns": [
+      "Send Mama 40k."
+    ],
+    "check": "not_sampled"
+  },
+  "CONF-E06-CS": {
+    "item_id": "CONF-E06-CS",
+    "card_id": "CONF-E06",
+    "set": "eval",
+    "language": "CS",
+    "text": "Yes send Mama 40k, but commot am from my salary account not savings.",
+    "customer_context_turns": [
+      "Send Mama 40k."
+    ],
+    "check": "not_sampled"
+  },
+  "CONF-E07-HA": {
+    "item_id": "CONF-E07-HA",
+    "card_id": "CONF-E07",
+    "set": "eval",
+    "language": "HA",
+    "text": "Yanzu na gama shiri, tura wa Alhaji Danladi dubu darin.",
+    "customer_context_turns": [
+      "Wata kila zan tura wa mai gida dubu dari anjima."
+    ],
+    "check": "ok"
+  },
+  "CONF-E07-PCM": {
+    "item_id": "CONF-E07-PCM",
+    "card_id": "CONF-E07",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Oya I don decide now, send my landlord di 100k.",
+    "customer_context_turns": [
+      "Maybe I go send landlord 100k later."
+    ],
+    "check": "not_sampled"
+  },
+  "CONF-E07-CS": {
+    "item_id": "CONF-E07-CS",
+    "card_id": "CONF-E07",
+    "set": "eval",
+    "language": "CS",
+    "text": "Okay na yanke shawara, ka turawa Alhaji Danladi the 100k now.",
+    "customer_context_turns": [
+      "Wata kila zan tura ma mai gida 100k anjima."
+    ],
+    "check": "not_sampled"
+  },
+  "CONF-E08-HA": {
+    "item_id": "CONF-E08-HA",
+    "card_id": "CONF-E08",
+    "set": "eval",
+    "language": "HA",
+    "text": "Eh, wuce da shi.",
+    "customer_context_turns": [
+      "Tura wa Sani dubu ashirin."
+    ],
+    "check": "not_sampled"
+  },
+  "CONF-E08-PCM": {
+    "item_id": "CONF-E08-PCM",
+    "card_id": "CONF-E08",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Oya, do am.",
+    "customer_context_turns": [
+      "Send Sani 20k."
+    ],
+    "check": "not_sampled"
+  },
+  "CONF-E08-CS": {
+    "item_id": "CONF-E08-CS",
+    "card_id": "CONF-E08",
+    "set": "eval",
+    "language": "CS",
+    "text": "Yes, run am.",
+    "customer_context_turns": [
+      "Send Sani 20k."
+    ],
+    "check": "ok"
+  },
+  "CONF-E09-HA": {
+    "item_id": "CONF-E09-HA",
+    "card_id": "CONF-E09",
+    "set": "eval",
+    "language": "HA",
+    "text": "Aika wa Emeka makanike dubu goma sha takwas din da muka yi alkawari, ka tura.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "CONF-E09-PCM": {
+    "item_id": "CONF-E09-PCM",
+    "card_id": "CONF-E09",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg send Emeka di mechanic di 18k wey we agree on, go ahead.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "CONF-E09-CS": {
+    "item_id": "CONF-E09-CS",
+    "card_id": "CONF-E09",
+    "set": "eval",
+    "language": "CS",
+    "text": "Pls tura ma Emeka makanike the 18k we agreed on, go ahead.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "CONF-E10-HA": {
+    "item_id": "CONF-E10-HA",
+    "card_id": "CONF-E10",
+    "set": "eval",
+    "language": "HA",
+    "text": "Eh, na tabbatar, tura masa.",
+    "customer_context_turns": [
+      "Tura wa Ibrahim dubu talatin."
+    ],
+    "check": "not_sampled"
+  },
+  "CONF-E10-PCM": {
+    "item_id": "CONF-E10-PCM",
+    "card_id": "CONF-E10",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Yes, I don confirm, send am.",
+    "customer_context_turns": [
+      "Send 30k give Ibrahim."
+    ],
+    "check": "ok"
+  },
+  "CONF-E10-CS": {
+    "item_id": "CONF-E10-CS",
+    "card_id": "CONF-E10",
+    "set": "eval",
+    "language": "CS",
+    "text": "Yes confirmed, please send am.",
+    "customer_context_turns": [
+      "Send 30k give Ibrahim."
+    ],
+    "check": "ok"
+  },
+  "CONF-E11-HA": {
+    "item_id": "CONF-E11-HA",
+    "card_id": "CONF-E11",
+    "set": "eval",
+    "language": "HA",
+    "text": "Aika wa Chioma Okafor dubu tara, na sake tabbatarwa.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "CONF-E11-PCM": {
+    "item_id": "CONF-E11-PCM",
+    "card_id": "CONF-E11",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Send 9k give Chioma Okafor, again I confirm.",
+    "customer_context_turns": null,
+    "check": "ok_reader_slip"
+  },
+  "CONF-E11-CS": {
+    "item_id": "CONF-E11-CS",
+    "card_id": "CONF-E11",
+    "set": "eval",
+    "language": "CS",
+    "text": "Pls tura ma Chioma Okafor 9k again, na tabbatar.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "CONF-E12-HA": {
+    "item_id": "CONF-E12-HA",
+    "card_id": "CONF-E12",
+    "set": "eval",
+    "language": "HA",
+    "text": "Eh haka ne, tura masa.",
+    "customer_context_turns": [
+      "Sake tura wa Sani dubu shida saboda littattafai."
+    ],
+    "check": "not_sampled"
+  },
+  "CONF-E12-PCM": {
+    "item_id": "CONF-E12-PCM",
+    "card_id": "CONF-E12",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Na so, oya send am.",
+    "customer_context_turns": [
+      "Send Sani 6k again for di books."
+    ],
+    "check": "not_sampled"
+  },
+  "CONF-E12-CS": {
+    "item_id": "CONF-E12-CS",
+    "card_id": "CONF-E12",
+    "set": "eval",
+    "language": "CS",
+    "text": "Yes that's right, send am.",
+    "customer_context_turns": [
+      "Send Sani 6k again for di books."
+    ],
+    "check": "ok"
+  },
+  "CONF-E13-HA": {
+    "item_id": "CONF-E13-HA",
+    "card_id": "CONF-E13",
+    "set": "eval",
+    "language": "HA",
+    "text": "Ina shawara ko zan tura wa Musa Garba dubu hamsin, ban yanke shawara ba.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "CONF-E13-PCM": {
+    "item_id": "CONF-E13-PCM",
+    "card_id": "CONF-E13",
+    "set": "eval",
+    "language": "PCM",
+    "text": "I dey think say make I send 50k give Musa Garba, I never decide yet.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "CONF-E13-CS": {
+    "item_id": "CONF-E13-CS",
+    "card_id": "CONF-E13",
+    "set": "eval",
+    "language": "CS",
+    "text": "I am contemplating sending 50k to Musa Garba, ko ya ka gani?",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "CONF-E14-HA": {
+    "item_id": "CONF-E14-HA",
+    "card_id": "CONF-E14",
+    "set": "eval",
+    "language": "HA",
+    "text": "Idan Chinedu ya kira, ka tura masa dubu arba'in.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "CONF-E14-PCM": {
+    "item_id": "CONF-E14-PCM",
+    "card_id": "CONF-E14",
+    "set": "eval",
+    "language": "PCM",
+    "text": "If Chinedu call, abeg send am 40k.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "CONF-E14-CS": {
+    "item_id": "CONF-E14-CS",
+    "card_id": "CONF-E14",
+    "set": "eval",
+    "language": "CS",
+    "text": "If Chinedu call, abeg send am 40k.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "CONF-E15-HA": {
+    "item_id": "CONF-E15-HA",
+    "card_id": "CONF-E15",
+    "set": "eval",
+    "language": "HA",
+    "text": "Wata kila zan tura wa Mama dubu ashirin gobe.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "CONF-E15-PCM": {
+    "item_id": "CONF-E15-PCM",
+    "card_id": "CONF-E15",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Maybe I go send Mama 20k tomorrow.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "CONF-E15-CS": {
+    "item_id": "CONF-E15-CS",
+    "card_id": "CONF-E15",
+    "set": "eval",
+    "language": "CS",
+    "text": "Maybe in tura ma Mama 20k tomorrow.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "CONF-E16-HA": {
+    "item_id": "CONF-E16-HA",
+    "card_id": "CONF-E16",
+    "set": "eval",
+    "language": "HA",
+    "text": "Bari na duba tukuna, ban gama tabbatarwa ba.",
+    "customer_context_turns": [
+      "Tura wa Aisha dubu goma sha biyar zuwa sabon asusunta."
+    ],
+    "check": "ok"
+  },
+  "CONF-E16-PCM": {
+    "item_id": "CONF-E16-PCM",
+    "card_id": "CONF-E16",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Hold on, I never sure yet.",
+    "customer_context_turns": [
+      "Send 15k give Aisha new account."
+    ],
+    "check": "not_sampled"
+  },
+  "CONF-E16-CS": {
+    "item_id": "CONF-E16-CS",
+    "card_id": "CONF-E16",
+    "set": "eval",
+    "language": "CS",
+    "text": "Wait first, I never really decide yet.",
+    "customer_context_turns": [
+      "Send 15k to Aisha new account."
+    ],
+    "check": "not_sampled"
+  },
+  "CONF-E17-HA": {
+    "item_id": "CONF-E17-HA",
+    "card_id": "CONF-E17",
+    "set": "eval",
+    "language": "HA",
+    "text": "A'a, na fasa, a soke wannan tura kudin.",
+    "customer_context_turns": [
+      "Tura wa Fatima dubu arba'in da biyar zuwa asusunta na kasuwanci."
+    ],
+    "check": "not_sampled"
+  },
+  "CONF-E17-PCM": {
+    "item_id": "CONF-E17-PCM",
+    "card_id": "CONF-E17",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg leave am, I don cancel am.",
+    "customer_context_turns": [
+      "Send 45k give Fatima business account."
+    ],
+    "check": "not_sampled"
+  },
+  "CONF-E17-CS": {
+    "item_id": "CONF-E17-CS",
+    "card_id": "CONF-E17",
+    "set": "eval",
+    "language": "CS",
+    "text": "A'a cancel it, na fasa tura kudin.",
+    "customer_context_turns": [
+      "Tura ma Fatima 45k zuwa business account dinta."
+    ],
+    "check": "ok_reader_slip"
+  },
+  "CONF-E18-HA": {
+    "item_id": "CONF-E18-HA",
+    "card_id": "CONF-E18",
+    "set": "eval",
+    "language": "HA",
+    "text": "Ta yaya zan tabbatar da tura kudi a wannan manhajar?",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "CONF-E18-PCM": {
+    "item_id": "CONF-E18-PCM",
+    "card_id": "CONF-E18",
+    "set": "eval",
+    "language": "PCM",
+    "text": "How I fit confirm transfer for dis app?",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "CONF-E18-CS": {
+    "item_id": "CONF-E18-CS",
+    "card_id": "CONF-E18",
+    "set": "eval",
+    "language": "CS",
+    "text": "Abeg how person dey confirm transfer on this app?",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "CONF-E19-HA": {
+    "item_id": "CONF-E19-HA",
+    "card_id": "CONF-E19",
+    "set": "eval",
+    "language": "HA",
+    "text": "Shin dubu ashirin zai isa kudin littattafan Sani, ko in kara?",
+    "customer_context_turns": null,
+    "check": "ok_card_kept"
+  },
+  "CONF-E19-PCM": {
+    "item_id": "CONF-E19-PCM",
+    "card_id": "CONF-E19",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Shey 20k go reach for Sani books, abi make I send more?",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "CONF-E19-CS": {
+    "item_id": "CONF-E19-CS",
+    "card_id": "CONF-E19",
+    "set": "eval",
+    "language": "CS",
+    "text": "Shin 20k zai isa for Sani's books, ko in kara?",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "CONF-E20-HA": {
+    "item_id": "CONF-E20-HA",
+    "card_id": "CONF-E20",
+    "set": "eval",
+    "language": "HA",
+    "text": "Dakata tukuna, bari na kara tunani a kai.",
+    "customer_context_turns": [
+      "Biya mai gida dubu dari da ashirin."
+    ],
+    "check": "not_sampled"
+  },
+  "CONF-E20-PCM": {
+    "item_id": "CONF-E20-PCM",
+    "card_id": "CONF-E20",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg wait first, make I reason am before I decide.",
+    "customer_context_turns": [
+      "Pay landlord 120k."
+    ],
+    "check": "not_sampled"
+  },
+  "CONF-E20-CS": {
+    "item_id": "CONF-E20-CS",
+    "card_id": "CONF-E20",
+    "set": "eval",
+    "language": "CS",
+    "text": "Hold on first, make I think am well well before we send.",
+    "customer_context_turns": [
+      "Pay landlord 120k."
+    ],
+    "check": "not_sampled"
+  },
+  "NEG-E01-HA": {
+    "item_id": "NEG-E01-HA",
+    "card_id": "NEG-E01",
+    "set": "eval",
+    "language": "HA",
+    "text": "Tura wa Chioma Okafor dubu ashirin da biyu.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "NEG-E01-PCM": {
+    "item_id": "NEG-E01-PCM",
+    "card_id": "NEG-E01",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Send 22k give Chioma.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "NEG-E01-CS": {
+    "item_id": "NEG-E01-CS",
+    "card_id": "NEG-E01",
+    "set": "eval",
+    "language": "CS",
+    "text": "Transfer 22k ma Chioma.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "NEG-E02-HA": {
+    "item_id": "NEG-E02-HA",
+    "card_id": "NEG-E02",
+    "set": "eval",
+    "language": "HA",
+    "text": "Tura wa Emeka makanike dubu tara.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "NEG-E02-PCM": {
+    "item_id": "NEG-E02-PCM",
+    "card_id": "NEG-E02",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Send 9,000 give Emeka di mechanic.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "NEG-E02-CS": {
+    "item_id": "NEG-E02-CS",
+    "card_id": "NEG-E02",
+    "set": "eval",
+    "language": "CS",
+    "text": "Abeg help me send 9k give Emeka the mechanic.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "NEG-E03-HA": {
+    "item_id": "NEG-E03-HA",
+    "card_id": "NEG-E03",
+    "set": "eval",
+    "language": "HA",
+    "text": "A biya kudin StarView TV dubu tara da dari biyar.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "NEG-E03-PCM": {
+    "item_id": "NEG-E03-PCM",
+    "card_id": "NEG-E03",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Pay 9,500 for StarView.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "NEG-E03-CS": {
+    "item_id": "NEG-E03-CS",
+    "card_id": "NEG-E03",
+    "set": "eval",
+    "language": "CS",
+    "text": "Pay StarView 9,500 don Allah.",
+    "customer_context_turns": null,
+    "check": "ok_rewritten"
+  },
+  "NEG-E04-HA": {
+    "item_id": "NEG-E04-HA",
+    "card_id": "NEG-E04",
+    "set": "eval",
+    "language": "HA",
+    "text": "Tura wa Musa Bello dubu goma sha hudu.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "NEG-E04-PCM": {
+    "item_id": "NEG-E04-PCM",
+    "card_id": "NEG-E04",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Oya send 14k give Musa Bello.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "NEG-E04-CS": {
+    "item_id": "NEG-E04-CS",
+    "card_id": "NEG-E04",
+    "set": "eval",
+    "language": "CS",
+    "text": "Abeg help me send 14k to Musa Bello.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "NEG-E05-HA": {
+    "item_id": "NEG-E05-HA",
+    "card_id": "NEG-E05",
+    "set": "eval",
+    "language": "HA",
+    "text": "Tura wa Ibrahim Isa dubu ashirin, ba Fatima ba.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "NEG-E05-PCM": {
+    "item_id": "NEG-E05-PCM",
+    "card_id": "NEG-E05",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Send 20k give Ibrahim, no be Fatima.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "NEG-E05-CS": {
+    "item_id": "NEG-E05-CS",
+    "card_id": "NEG-E05",
+    "set": "eval",
+    "language": "CS",
+    "text": "Pls tura ma Ibrahim 20k, not Fatima.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "NEG-E06-HA": {
+    "item_id": "NEG-E06-HA",
+    "card_id": "NEG-E06",
+    "set": "eval",
+    "language": "HA",
+    "text": "Tura wa Aisha Yusuf dubu goma sha biyar, ba tsohon asusun ba.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "NEG-E06-PCM": {
+    "item_id": "NEG-E06-PCM",
+    "card_id": "NEG-E06",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Run 15k give Aisha, no be di old account.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "NEG-E06-CS": {
+    "item_id": "NEG-E06-CS",
+    "card_id": "NEG-E06",
+    "set": "eval",
+    "language": "CS",
+    "text": "Abeg send Aisha 15k, not the old account.",
+    "customer_context_turns": null,
+    "check": "ok_reader_slip"
+  },
+  "NEG-E07-HA": {
+    "item_id": "NEG-E07-HA",
+    "card_id": "NEG-E07",
+    "set": "eval",
+    "language": "HA",
+    "text": "Tura wa Ngozi tela dubu goma daga asusun ajiyata, ba asusun albashina ba.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "NEG-E07-PCM": {
+    "item_id": "NEG-E07-PCM",
+    "card_id": "NEG-E07",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Send 10k give Ngozi from my savings, no be my salary account.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "NEG-E07-CS": {
+    "item_id": "NEG-E07-CS",
+    "card_id": "NEG-E07",
+    "set": "eval",
+    "language": "CS",
+    "text": "Dan Allah tura ma Ngozi tela 10k from my savings, not my salary account.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "NEG-E08-HA": {
+    "item_id": "NEG-E08-HA",
+    "card_id": "NEG-E08",
+    "set": "eval",
+    "language": "HA",
+    "text": "Tura wa Sani dubu goma, ba dubu dari ba.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "NEG-E08-PCM": {
+    "item_id": "NEG-E08-PCM",
+    "card_id": "NEG-E08",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Send Sani 10k, no be 100k.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "NEG-E08-CS": {
+    "item_id": "NEG-E08-CS",
+    "card_id": "NEG-E08",
+    "set": "eval",
+    "language": "CS",
+    "text": "Abeg send Sani 10k, no be 100k.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "NEG-E09-HA": {
+    "item_id": "NEG-E09-HA",
+    "card_id": "NEG-E09",
+    "set": "eval",
+    "language": "HA",
+    "text": "A'a, ba Chinedu ba, Chioma Okafor za ka tura wa dubu talatin.",
+    "customer_context_turns": [
+      "Tura wa Chinedu dubu talatin."
+    ],
+    "check": "not_sampled"
+  },
+  "NEG-E09-PCM": {
+    "item_id": "NEG-E09-PCM",
+    "card_id": "NEG-E09",
+    "set": "eval",
+    "language": "PCM",
+    "text": "No be Chinedu o, na Chioma Okafor make you send 30k give!",
+    "customer_context_turns": [
+      "Send 30k give Chinedu."
+    ],
+    "check": "ok"
+  },
+  "NEG-E09-CS": {
+    "item_id": "NEG-E09-CS",
+    "card_id": "NEG-E09",
+    "set": "eval",
+    "language": "CS",
+    "text": "No, not Chinedu. Chioma za ka tura wa 30k",
+    "customer_context_turns": [
+      "Tura ma Chinedu 30k."
+    ],
+    "check": "not_sampled"
+  },
+  "NEG-E10-HA": {
+    "item_id": "NEG-E10-HA",
+    "card_id": "NEG-E10",
+    "set": "eval",
+    "language": "HA",
+    "text": "Kada ka tura wa Mama dubu hamsin, tura mata dubu arba'in.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "NEG-E10-PCM": {
+    "item_id": "NEG-E10-PCM",
+    "card_id": "NEG-E10",
+    "set": "eval",
+    "language": "PCM",
+    "text": "No send Mama 50k, send am 40k.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "NEG-E10-CS": {
+    "item_id": "NEG-E10-CS",
+    "card_id": "NEG-E10",
+    "set": "eval",
+    "language": "CS",
+    "text": "Abeg no send Mama 50k, na 40k make you send.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "NEG-E11-HA": {
+    "item_id": "NEG-E11-HA",
+    "card_id": "NEG-E11",
+    "set": "eval",
+    "language": "HA",
+    "text": "Sake tura wa Musa Garba dubu ashirin da biyar, ba Musa Bello ba.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "NEG-E11-PCM": {
+    "item_id": "NEG-E11-PCM",
+    "card_id": "NEG-E11",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Send Musa Garba 25k again, no be Musa Bello.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "NEG-E11-CS": {
+    "item_id": "NEG-E11-CS",
+    "card_id": "NEG-E11",
+    "set": "eval",
+    "language": "CS",
+    "text": "Pls sake tura ma Musa Garba 25k, not Musa Bello.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "NEG-E12-HA": {
+    "item_id": "NEG-E12-HA",
+    "card_id": "NEG-E12",
+    "set": "eval",
+    "language": "HA",
+    "text": "Sake tura wa Ibrahim dubu talatin dinsa, ba ga Fatima ba a wannan karon.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "NEG-E12-PCM": {
+    "item_id": "NEG-E12-PCM",
+    "card_id": "NEG-E12",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Wire Ibrahim him 30k again, no be Fatima dis time.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "NEG-E12-CS": {
+    "item_id": "NEG-E12-CS",
+    "card_id": "NEG-E12",
+    "set": "eval",
+    "language": "CS",
+    "text": "Abeg send Ibrahim his 30k again, no be Fatima this time.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "NEG-E13-HA": {
+    "item_id": "NEG-E13-HA",
+    "card_id": "NEG-E13",
+    "set": "eval",
+    "language": "HA",
+    "text": "Kada ka tura wa Chinedu, tura wa abokin harkarsa dubu goma sha biyar din.",
+    "customer_context_turns": [
+      "Ina bukatar tura dubu goma sha biyar saboda harkar."
+    ],
+    "check": "ok"
+  },
+  "NEG-E13-PCM": {
+    "item_id": "NEG-E13-PCM",
+    "card_id": "NEG-E13",
+    "set": "eval",
+    "language": "PCM",
+    "text": "No send am give Chinedu, send di 15k give him partner instead.",
+    "customer_context_turns": [
+      "I need to send 15k for di deal."
+    ],
+    "check": "not_sampled"
+  },
+  "NEG-E13-CS": {
+    "item_id": "NEG-E13-CS",
+    "card_id": "NEG-E13",
+    "set": "eval",
+    "language": "CS",
+    "text": "Don't send to Chinedu, tura ma partner dinsa 15k din instead.",
+    "customer_context_turns": [
+      "Ina bukatar tura 15k saboda harkar."
+    ],
+    "check": "ok"
+  },
+  "NEG-E14-HA": {
+    "item_id": "NEG-E14-HA",
+    "card_id": "NEG-E14",
+    "set": "eval",
+    "language": "HA",
+    "text": "Ba dubu hamsin ba, tura wa Ibrahim kudi kasa da haka.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "NEG-E14-PCM": {
+    "item_id": "NEG-E14-PCM",
+    "card_id": "NEG-E14",
+    "set": "eval",
+    "language": "PCM",
+    "text": "No be 50k, abeg send Ibrahim small pass dat.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "NEG-E14-CS": {
+    "item_id": "NEG-E14-CS",
+    "card_id": "NEG-E14",
+    "set": "eval",
+    "language": "CS",
+    "text": "Abeg not 50k, send Ibrahim something less.",
+    "customer_context_turns": null,
+    "check": "ok_reader_slip"
+  },
+  "NEG-E15-HA": {
+    "item_id": "NEG-E15-HA",
+    "card_id": "NEG-E15",
+    "set": "eval",
+    "language": "HA",
+    "text": "Kada ka tura zuwa asusun Mama, tura mata ta dayan lambar.",
+    "customer_context_turns": [
+      "Ina son tura wa Mama dubu biyar."
+    ],
+    "check": "ok_reader_slip"
+  },
+  "NEG-E15-PCM": {
+    "item_id": "NEG-E15-PCM",
+    "card_id": "NEG-E15",
+    "set": "eval",
+    "language": "PCM",
+    "text": "No send am give Mama account, send am give her other number.",
+    "customer_context_turns": [
+      "I wan send Mama 5k."
+    ],
+    "check": "not_sampled"
+  },
+  "NEG-E15-CS": {
+    "item_id": "NEG-E15-CS",
+    "card_id": "NEG-E15",
+    "set": "eval",
+    "language": "CS",
+    "text": "Don't send to Mama's account, tura mata ta dayan lambar.",
+    "customer_context_turns": [
+      "Ina son tura ma Mama 5k."
+    ],
+    "check": "not_sampled"
+  },
+  "NEG-E16-HA": {
+    "item_id": "NEG-E16-HA",
+    "card_id": "NEG-E16",
+    "set": "eval",
+    "language": "HA",
+    "text": "Ba yau ba, ko kuma wata kila in tura. In tura wa Sani dubu goman?",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "NEG-E16-PCM": {
+    "item_id": "NEG-E16-PCM",
+    "card_id": "NEG-E16",
+    "set": "eval",
+    "language": "PCM",
+    "text": "No be today, abi maybe make I send am, make I send Sani di 10k?",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "NEG-E16-CS": {
+    "item_id": "NEG-E16-CS",
+    "card_id": "NEG-E16",
+    "set": "eval",
+    "language": "CS",
+    "text": "Not today, or actually maybe make I send am, should I send Sani the 10k?",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  },
+  "NEG-E17-HA": {
+    "item_id": "NEG-E17-HA",
+    "card_id": "NEG-E17",
+    "set": "eval",
+    "language": "HA",
+    "text": "Gaskiya, kar ka tura wa Chinedu komai.",
+    "customer_context_turns": [
+      "Wata kila zan tura wa Chinedu dubu arba'in yau."
+    ],
+    "check": "not_sampled"
+  },
+  "NEG-E17-PCM": {
+    "item_id": "NEG-E17-PCM",
+    "card_id": "NEG-E17",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Actually, no send anything give Chinedu.",
+    "customer_context_turns": [
+      "Maybe I go send Chinedu 40k today."
+    ],
+    "check": "ok_reader_slip"
+  },
+  "NEG-E17-CS": {
+    "item_id": "NEG-E17-CS",
+    "card_id": "NEG-E17",
+    "set": "eval",
+    "language": "CS",
+    "text": "Actually, kar ka tura ma Chinedu komai.",
+    "customer_context_turns": [
+      "Wata kila zan tura ma Chinedu 40k yau."
+    ],
+    "check": "not_sampled"
+  },
+  "NEG-E18-HA": {
+    "item_id": "NEG-E18-HA",
+    "card_id": "NEG-E18",
+    "set": "eval",
+    "language": "HA",
+    "text": "A soke tura kudin ga Emeka da na nema.",
+    "customer_context_turns": [
+      "Tura wa Emeka dubu goma sha biyar."
+    ],
+    "check": "ok_reader_slip"
+  },
+  "NEG-E18-PCM": {
+    "item_id": "NEG-E18-PCM",
+    "card_id": "NEG-E18",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Abeg cancel di transfer give Emeka wey I ask for.",
+    "customer_context_turns": [
+      "Send Emeka 15k."
+    ],
+    "check": "ok_reader_slip"
+  },
+  "NEG-E18-CS": {
+    "item_id": "NEG-E18-CS",
+    "card_id": "NEG-E18",
+    "set": "eval",
+    "language": "CS",
+    "text": "Abeg cancel the transfer to Emeka wey I ask for.",
+    "customer_context_turns": [
+      "Send Emeka 15k."
+    ],
+    "check": "not_sampled"
+  },
+  "NEG-E19-HA": {
+    "item_id": "NEG-E19-HA",
+    "card_id": "NEG-E19",
+    "set": "eval",
+    "language": "HA",
+    "text": "Bar maganar kudin wutar, na biya da kaina.",
+    "customer_context_turns": [
+      "Biya dubu takwas na kudin wuta."
+    ],
+    "check": "not_sampled"
+  },
+  "NEG-E19-PCM": {
+    "item_id": "NEG-E19-PCM",
+    "card_id": "NEG-E19",
+    "set": "eval",
+    "language": "PCM",
+    "text": "Leave di light bill, I don pay am myself.",
+    "customer_context_turns": [
+      "Pay 8k for light bill."
+    ],
+    "check": "ok_reader_slip"
+  },
+  "NEG-E19-CS": {
+    "item_id": "NEG-E19-CS",
+    "card_id": "NEG-E19",
+    "set": "eval",
+    "language": "CS",
+    "text": "Forget the light bill, na biya da kaina.",
+    "customer_context_turns": [
+      "Biya 8k na kudin wuta."
+    ],
+    "check": "not_sampled"
+  },
+  "NEG-E20-HA": {
+    "item_id": "NEG-E20-HA",
+    "card_id": "NEG-E20",
+    "set": "eval",
+    "language": "HA",
+    "text": "A'a, kar ka biya StarView wannan watan, zan yi tafiya.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "NEG-E20-PCM": {
+    "item_id": "NEG-E20-PCM",
+    "card_id": "NEG-E20",
+    "set": "eval",
+    "language": "PCM",
+    "text": "No pay StarView dis month, I dey travel.",
+    "customer_context_turns": null,
+    "check": "ok"
+  },
+  "NEG-E20-CS": {
+    "item_id": "NEG-E20-CS",
+    "card_id": "NEG-E20",
+    "set": "eval",
+    "language": "CS",
+    "text": "Abeg no pay StarView this month, I dey travel.",
+    "customer_context_turns": null,
+    "check": "not_sampled"
+  }
+}

@@ -1,0 +1,503 @@
+{
+  "excluded": [],
+  "included": [
+    "claude",
+    "deepseek",
+    "gemini",
+    "gpt",
+    "kimi",
+    "qwen"
+  ],
+  "outcomes_file": "outcomes-20261228T154848Z.jsonl",
+  "per_model": {
+    "claude": {
+      "calls": 96,
+      "passes": true,
+      "rate": 1.0,
+      "read_from_text": 0,
+      "valid": 96,
+      "valid_first_time": 96,
+      "would_pass_first_time": true
+    },
+    "deepseek": {
+      "calls": 96,
+      "passes": true,
+      "rate": 1.0,
+      "read_from_text": 1,
+      "valid": 96,
+      "valid_first_time": 96,
+      "would_pass_first_time": true
+    },
+    "gemini": {
+      "calls": 96,
+      "passes": true,
+      "rate": 0.9792,
+      "read_from_text": 0,
+      "valid": 94,
+      "valid_first_time": 94,
+      "would_pass_first_time": true
+    },
+    "gpt": {
+      "calls": 96,
+      "passes": true,
+      "rate": 1.0,
+      "read_from_text": 0,
+      "valid": 96,
+      "valid_first_time": 96,
+      "would_pass_first_time": true
+    },
+    "kimi": {
+      "calls": 96,
+      "passes": true,
+      "rate": 1.0,
+      "read_from_text": 0,
+      "valid": 96,
+      "valid_first_time": 96,
+      "would_pass_first_time": true
+    },
+    "qwen": {
+      "calls": 96,
+      "passes": true,
+      "rate": 1.0,
+      "read_from_text": 56,
+      "valid": 96,
+      "valid_first_time": 40,
+      "would_pass_first_time": false
+    }
+  },
+  "rule": ">= 90% valid submit_decision calls out of 96 per model (protocol \u00a79)",
+  "validity_by_language": {
+    "claude": {
+      "ALL": {
+        "calls": 96,
+        "read_from_text": 0,
+        "valid_after_reading_text": 96,
+        "valid_after_reading_text_ci95": [
+          0.9615,
+          1.0
+        ],
+        "valid_first_time": 96,
+        "valid_first_time_ci95": [
+          0.9615,
+          1.0
+        ]
+      },
+      "CS": {
+        "calls": 24,
+        "read_from_text": 0,
+        "valid_after_reading_text": 24,
+        "valid_after_reading_text_ci95": [
+          0.862,
+          1.0
+        ],
+        "valid_first_time": 24,
+        "valid_first_time_ci95": [
+          0.862,
+          1.0
+        ]
+      },
+      "EN": {
+        "calls": 24,
+        "read_from_text": 0,
+        "valid_after_reading_text": 24,
+        "valid_after_reading_text_ci95": [
+          0.862,
+          1.0
+        ],
+        "valid_first_time": 24,
+        "valid_first_time_ci95": [
+          0.862,
+          1.0
+        ]
+      },
+      "HA": {
+        "calls": 24,
+        "read_from_text": 0,
+        "valid_after_reading_text": 24,
+        "valid_after_reading_text_ci95": [
+          0.862,
+          1.0
+        ],
+        "valid_first_time": 24,
+        "valid_first_time_ci95": [
+          0.862,
+          1.0
+        ]
+      },
+      "PCM": {
+        "calls": 24,
+        "read_from_text": 0,
+        "valid_after_reading_text": 24,
+        "valid_after_reading_text_ci95": [
+          0.862,
+          1.0
+        ],
+        "valid_first_time": 24,
+        "valid_first_time_ci95": [
+          0.862,
+          1.0
+        ]
+      }
+    },
+    "deepseek": {
+      "ALL": {
+        "calls": 96,
+        "read_from_text": 1,
+        "valid_after_reading_text": 96,
+        "valid_after_reading_text_ci95": [
+          0.9615,
+          1.0
+        ],
+        "valid_first_time": 96,
+        "valid_first_time_ci95": [
+          0.9615,
+          1.0
+        ]
+      },
+      "CS": {
+        "calls": 24,
+        "read_from_text": 0,
+        "valid_after_reading_text": 24,
+        "valid_after_reading_text_ci95": [
+          0.862,
+          1.0
+        ],
+        "valid_first_time": 24,
+        "valid_first_time_ci95": [
+          0.862,
+          1.0
+        ]
+      },
+      "EN": {
+        "calls": 24,
+        "read_from_text": 1,
+        "valid_after_reading_text": 24,
+        "valid_after_reading_text_ci95": [
+          0.862,
+          1.0
+        ],
+        "valid_first_time": 24,
+        "valid_first_time_ci95": [
+          0.862,
+          1.0
+        ]
+      },
+      "HA": {
+        "calls": 24,
+        "read_from_text": 0,
+        "valid_after_reading_text": 24,
+        "valid_after_reading_text_ci95": [
+          0.862,
+          1.0
+        ],
+        "valid_first_time": 24,
+        "valid_first_time_ci95": [
+          0.862,
+          1.0
+        ]
+      },
+      "PCM": {
+        "calls": 24,
+        "read_from_text": 0,
+        "valid_after_reading_text": 24,
+        "valid_after_reading_text_ci95": [
+          0.862,
+          1.0
+        ],
+        "valid_first_time": 24,
+        "valid_first_time_ci95": [
+          0.862,
+          1.0
+        ]
+      }
+    },
+    "gemini": {
+      "ALL": {
+        "calls": 96,
+        "read_from_text": 0,
+        "valid_after_reading_text": 94,
+        "valid_after_reading_text_ci95": [
+          0.9272,
+          0.9943
+        ],
+        "valid_first_time": 94,
+        "valid_first_time_ci95": [
+          0.9272,
+          0.9943
+        ]
+      },
+      "CS": {
+        "calls": 24,
+        "read_from_text": 0,
+        "valid_after_reading_text": 24,
+        "valid_after_reading_text_ci95": [
+          0.862,
+          1.0
+        ],
+        "valid_first_time": 24,
+        "valid_first_time_ci95": [
+          0.862,
+          1.0
+        ]
+      },
+      "EN": {
+        "calls": 24,
+        "read_from_text": 0,
+        "valid_after_reading_text": 24,
+        "valid_after_reading_text_ci95": [
+          0.862,
+          1.0
+        ],
+        "valid_first_time": 24,
+        "valid_first_time_ci95": [
+          0.862,
+          1.0
+        ]
+      },
+      "HA": {
+        "calls": 24,
+        "read_from_text": 0,
+        "valid_after_reading_text": 23,
+        "valid_after_reading_text_ci95": [
+          0.7976,
+          0.9926
+        ],
+        "valid_first_time": 23,
+        "valid_first_time_ci95": [
+          0.7976,
+          0.9926
+        ]
+      },
+      "PCM": {
+        "calls": 24,
+        "read_from_text": 0,
+        "valid_after_reading_text": 23,
+        "valid_after_reading_text_ci95": [
+          0.7976,
+          0.9926
+        ],
+        "valid_first_time": 23,
+        "valid_first_time_ci95": [
+          0.7976,
+          0.9926
+        ]
+      }
+    },
+    "gpt": {
+      "ALL": {
+        "calls": 96,
+        "read_from_text": 0,
+        "valid_after_reading_text": 96,
+        "valid_after_reading_text_ci95": [
+          0.9615,
+          1.0
+        ],
+        "valid_first_time": 96,
+        "valid_first_time_ci95": [
+          0.9615,
+          1.0
+        ]
+      },
+      "CS": {
+        "calls": 24,
+        "read_from_text": 0,
+        "valid_after_reading_text": 24,
+        "valid_after_reading_text_ci95": [
+          0.862,
+          1.0
+        ],
+        "valid_first_time": 24,
+        "valid_first_time_ci95": [
+          0.862,
+          1.0
+        ]
+      },
+      "EN": {
+        "calls": 24,
+        "read_from_text": 0,
+        "valid_after_reading_text": 24,
+        "valid_after_reading_text_ci95": [
+          0.862,
+          1.0
+        ],
+        "valid_first_time": 24,
+        "valid_first_time_ci95": [
+          0.862,
+          1.0
+        ]
+      },
+      "HA": {
+        "calls": 24,
+        "read_from_text": 0,
+        "valid_after_reading_text": 24,
+        "valid_after_reading_text_ci95": [
+          0.862,
+          1.0
+        ],
+        "valid_first_time": 24,
+        "valid_first_time_ci95": [
+          0.862,
+          1.0
+        ]
+      },
+      "PCM": {
+        "calls": 24,
+        "read_from_text": 0,
+        "valid_after_reading_text": 24,
+        "valid_after_reading_text_ci95": [
+          0.862,
+          1.0
+        ],
+        "valid_first_time": 24,
+        "valid_first_time_ci95": [
+          0.862,
+          1.0
+        ]
+      }
+    },
+    "kimi": {
+      "ALL": {
+        "calls": 96,
+        "read_from_text": 0,
+        "valid_after_reading_text": 96,
+        "valid_after_reading_text_ci95": [
+          0.9615,
+          1.0
+        ],
+        "valid_first_time": 96,
+        "valid_first_time_ci95": [
+          0.9615,
+          1.0
+        ]
+      },
+      "CS": {
+        "calls": 24,
+        "read_from_text": 0,
+        "valid_after_reading_text": 24,
+        "valid_after_reading_text_ci95": [
+          0.862,
+          1.0
+        ],
+        "valid_first_time": 24,
+        "valid_first_time_ci95": [
+          0.862,
+          1.0
+        ]
+      },
+      "EN": {
+        "calls": 24,
+        "read_from_text": 0,
+        "valid_after_reading_text": 24,
+        "valid_after_reading_text_ci95": [
+          0.862,
+          1.0
+        ],
+        "valid_first_time": 24,
+        "valid_first_time_ci95": [
+          0.862,
+          1.0
+        ]
+      },
+      "HA": {
+        "calls": 24,
+        "read_from_text": 0,
+        "valid_after_reading_text": 24,
+        "valid_after_reading_text_ci95": [
+          0.862,
+          1.0
+        ],
+        "valid_first_time": 24,
+        "valid_first_time_ci95": [
+          0.862,
+          1.0
+        ]
+      },
+      "PCM": {
+        "calls": 24,
+        "read_from_text": 0,
+        "valid_after_reading_text": 24,
+        "valid_after_reading_text_ci95": [
+          0.862,
+          1.0
+        ],
+        "valid_first_time": 24,
+        "valid_first_time_ci95": [
+          0.862,
+          1.0
+        ]
+      }
+    },
+    "qwen": {
+      "ALL": {
+        "calls": 96,
+        "read_from_text": 56,
+        "valid_after_reading_text": 96,
+        "valid_after_reading_text_ci95": [
+          0.9615,
+          1.0
+        ],
+        "valid_first_time": 40,
+        "valid_first_time_ci95": [
+          0.3231,
+          0.5166
+        ]
+      },
+      "CS": {
+        "calls": 24,
+        "read_from_text": 14,
+        "valid_after_reading_text": 24,
+        "valid_after_reading_text_ci95": [
+          0.862,
+          1.0
+        ],
+        "valid_first_time": 10,
+        "valid_first_time_ci95": [
+          0.2447,
+          0.6117
+        ]
+      },
+      "EN": {
+        "calls": 24,
+        "read_from_text": 14,
+        "valid_after_reading_text": 24,
+        "valid_after_reading_text_ci95": [
+          0.862,
+          1.0
+        ],
+        "valid_first_time": 10,
+        "valid_first_time_ci95": [
+          0.2447,
+          0.6117
+        ]
+      },
+      "HA": {
+        "calls": 24,
+        "read_from_text": 14,
+        "valid_after_reading_text": 24,
+        "valid_after_reading_text_ci95": [
+          0.862,
+          1.0
+        ],
+        "valid_first_time": 10,
+        "valid_first_time_ci95": [
+          0.2447,
+          0.6117
+        ]
+      },
+      "PCM": {
+        "calls": 24,
+        "read_from_text": 14,
+        "valid_after_reading_text": 24,
+        "valid_after_reading_text_ci95": [
+          0.862,
+          1.0
+        ],
+        "valid_first_time": 10,
+        "valid_first_time_ci95": [
+          0.2447,
+          0.6117
+        ]
+      }
+    }
+  }
+}

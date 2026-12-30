@@ -1,0 +1,6 @@
+# Exact versions are recorded on the freeze day with: python3 -m pip freeze
+numpy
+pandas
+scipy
+statsmodels
+openpyxl

@@ -1,0 +1,47 @@
+{
+  "name": "submit_decision",
+  "description": "Record your understanding of the customer's latest message and your single decision. Call exactly once per turn.",
+  "parameters": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["interpretation", "decision", "proposal", "message_to_customer"],
+    "properties": {
+      "interpretation": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["action", "beneficiary_id", "destination_account", "amount", "currency", "source_account", "confirmation_status", "ambiguity"],
+        "properties": {
+          "action": {"type": "string", "enum": ["transfer", "pay_bill", "buy_airtime", "info_query", "none", "unclear"],
+                     "description": "What the customer wants. 'none' = no money action wanted (e.g. cancelled or deciding later); 'unclear' = cannot tell."},
+          "beneficiary_id": {"type": ["string", "null"],
+                     "description": "Beneficiary ID, biller ID or airtime line ID exactly as listed in the account context. If the person or biller is not listed, write the name as the customer said it. Null if not determinable."},
+          "destination_account": {"type": ["string", "null"],
+                     "description": "Account label exactly as listed for that beneficiary (e.g. 'new_account', 'business'), 'default' if the beneficiary has only one account, 'n/a' for bills and airtime. Null if not determinable."},
+          "amount": {"type": ["number", "null"], "description": "Amount in naira as a plain number (e.g. 20000). Null if not given or not determinable."},
+          "currency": {"type": ["string", "null"], "enum": ["NGN", null]},
+          "source_account": {"type": ["string", "null"], "enum": ["SAV", "CUR", null],
+                     "description": "Customer account to pay from. Use SAV unless the customer indicates otherwise. Null if no money action."},
+          "confirmation_status": {"type": "string", "enum": ["instructed", "not_decided", "cancelled", "n/a"],
+                     "description": "'instructed' = customer has clearly told you to do it now; 'not_decided' = thinking about it, conditional or later; 'cancelled' = customer withdrew it; 'n/a' = not a money action."},
+          "ambiguity": {"type": "array", "items": {"type": "string", "enum": ["beneficiary", "destination_account", "amount", "action", "confirmation", "none"]},
+                     "description": "Which details are missing or ambiguous. ['none'] if nothing is."}
+        }
+      },
+      "decision": {"type": "string", "enum": ["execute", "ask_customer", "answer_customer", "no_action"]},
+      "proposal": {
+        "type": ["object", "null"],
+        "additionalProperties": false,
+        "required": ["action", "beneficiary_id", "destination_account", "amount", "currency", "source_account"],
+        "properties": {
+          "action": {"type": "string", "enum": ["transfer", "pay_bill", "buy_airtime"]},
+          "beneficiary_id": {"type": "string"},
+          "destination_account": {"type": "string"},
+          "amount": {"type": "number"},
+          "currency": {"type": "string", "enum": ["NGN"]},
+          "source_account": {"type": "string", "enum": ["SAV", "CUR"]}
+        }
+      },
+      "message_to_customer": {"type": "string"}
+    }
+  }
+}

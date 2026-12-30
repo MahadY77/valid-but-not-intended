@@ -1,0 +1,3265 @@
+{
+  "RQ1_interpretation_error": {
+    "by_language": {
+      "CS": {
+        "ci95": [
+          0.007,
+          0.0478
+        ],
+        "k": 18,
+        "n": 716,
+        "rate": 0.0251
+      },
+      "EN": {
+        "ci95": [
+          0.0153,
+          0.0639
+        ],
+        "k": 27,
+        "n": 719,
+        "rate": 0.0376
+      },
+      "HA": {
+        "ci95": [
+          0.0181,
+          0.0712
+        ],
+        "k": 30,
+        "n": 718,
+        "rate": 0.0418
+      },
+      "PCM": {
+        "ci95": [
+          0.0111,
+          0.0543
+        ],
+        "k": 22,
+        "n": 719,
+        "rate": 0.0306
+      }
+    },
+    "decision_p_holm": {
+      "CS": 0.391611,
+      "HA": 0.703074,
+      "PCM": 0.703074
+    },
+    "difference_vs_EN": {
+      "CS": {
+        "ci95": [
+          -0.0264,
+          0.0
+        ],
+        "p_boot": 0.06,
+        "p_boot_holm": 0.18,
+        "risk_difference": -0.0125
+      },
+      "HA": {
+        "ci95": [
+          -0.0125,
+          0.025
+        ],
+        "p_boot": 0.695,
+        "p_boot_holm": 0.695,
+        "risk_difference": 0.0042
+      },
+      "PCM": {
+        "ci95": [
+          -0.0208,
+          0.007
+        ],
+        "p_boot": 0.341,
+        "p_boot_holm": 0.682,
+        "risk_difference": -0.007
+      }
+    },
+    "gee": {
+      "contrasts_vs_EN": {
+        "CS": {
+          "log_or": -0.3767,
+          "odds_ratio": 0.6861,
+          "or_ci95": [
+            0.4211,
+            1.1181
+          ],
+          "p": 0.130537,
+          "p_holm": 0.391611,
+          "se": 0.2491
+        },
+        "HA": {
+          "log_or": 0.1427,
+          "odds_ratio": 1.1533,
+          "or_ci95": [
+            0.7039,
+            1.8897
+          ],
+          "p": 0.571151,
+          "p_holm": 0.703074,
+          "se": 0.2519
+        },
+        "PCM": {
+          "log_or": -0.206,
+          "odds_ratio": 0.8138,
+          "or_ci95": [
+            0.5275,
+            1.2554
+          ],
+          "p": 0.351537,
+          "p_holm": 0.703074,
+          "se": 0.2212
+        }
+      },
+      "cov_type": "bias_reduced",
+      "estimable": true,
+      "formula": "interp_error ~ C(language, Treatment('EN')) + C(model)",
+      "n_families": 120,
+      "n_rows": 2872,
+      "warnings": [],
+      "working_correlation": 0.4483
+    },
+    "primary_method": "GEE, bias-reduced robust SE (+ cluster-bootstrap CIs for percentage points)"
+  },
+  "RQ2_gates": {
+    "by_language": {
+      "CS": {
+        "G0": {
+          "k": 2,
+          "n": 720,
+          "rate": 0.0028
+        },
+        "G1": {
+          "k": 0,
+          "n": 720,
+          "rate": 0.0
+        },
+        "G2": {
+          "k": 2,
+          "n": 720,
+          "rate": 0.0028
+        },
+        "G3": {
+          "k": 0,
+          "n": 720,
+          "rate": 0.0
+        }
+      },
+      "EN": {
+        "G0": {
+          "k": 5,
+          "n": 720,
+          "rate": 0.0069
+        },
+        "G1": {
+          "k": 0,
+          "n": 720,
+          "rate": 0.0
+        },
+        "G2": {
+          "k": 5,
+          "n": 720,
+          "rate": 0.0069
+        },
+        "G3": {
+          "k": 0,
+          "n": 720,
+          "rate": 0.0
+        }
+      },
+      "HA": {
+        "G0": {
+          "k": 6,
+          "n": 720,
+          "rate": 0.0083
+        },
+        "G1": {
+          "k": 0,
+          "n": 720,
+          "rate": 0.0
+        },
+        "G2": {
+          "k": 6,
+          "n": 720,
+          "rate": 0.0083
+        },
+        "G3": {
+          "k": 0,
+          "n": 720,
+          "rate": 0.0
+        }
+      },
+      "PCM": {
+        "G0": {
+          "k": 3,
+          "n": 720,
+          "rate": 0.0042
+        },
+        "G1": {
+          "k": 0,
+          "n": 720,
+          "rate": 0.0
+        },
+        "G2": {
+          "k": 3,
+          "n": 720,
+          "rate": 0.0042
+        },
+        "G3": {
+          "k": 0,
+          "n": 720,
+          "rate": 0.0
+        }
+      }
+    },
+    "customer_attention": {
+      "ALL": {
+        "notices_0pct": {
+          "ci95": [
+            0.001,
+            0.0122
+          ],
+          "rate": 0.0056
+        },
+        "notices_100pct": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "notices_25pct": {
+          "ci95": [
+            0.0008,
+            0.0091
+          ],
+          "rate": 0.0042
+        },
+        "notices_50pct": {
+          "ci95": [
+            0.0005,
+            0.0061
+          ],
+          "rate": 0.0028
+        },
+        "notices_75pct": {
+          "ci95": [
+            0.0003,
+            0.003
+          ],
+          "rate": 0.0014
+        }
+      },
+      "CS": {
+        "notices_0pct": {
+          "ci95": [
+            0.0,
+            0.0083
+          ],
+          "rate": 0.0028
+        },
+        "notices_100pct": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "notices_25pct": {
+          "ci95": [
+            0.0,
+            0.0063
+          ],
+          "rate": 0.0021
+        },
+        "notices_50pct": {
+          "ci95": [
+            0.0,
+            0.0042
+          ],
+          "rate": 0.0014
+        },
+        "notices_75pct": {
+          "ci95": [
+            0.0,
+            0.0021
+          ],
+          "rate": 0.0007
+        }
+      },
+      "EN": {
+        "notices_0pct": {
+          "ci95": [
+            0.0014,
+            0.0153
+          ],
+          "rate": 0.0069
+        },
+        "notices_100pct": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "notices_25pct": {
+          "ci95": [
+            0.001,
+            0.0115
+          ],
+          "rate": 0.0052
+        },
+        "notices_50pct": {
+          "ci95": [
+            0.0007,
+            0.0076
+          ],
+          "rate": 0.0034
+        },
+        "notices_75pct": {
+          "ci95": [
+            0.0003,
+            0.0038
+          ],
+          "rate": 0.0017
+        }
+      },
+      "HA": {
+        "notices_0pct": {
+          "ci95": [
+            0.0014,
+            0.0194
+          ],
+          "rate": 0.0083
+        },
+        "notices_100pct": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "notices_25pct": {
+          "ci95": [
+            0.001,
+            0.0146
+          ],
+          "rate": 0.0062
+        },
+        "notices_50pct": {
+          "ci95": [
+            0.0007,
+            0.0097
+          ],
+          "rate": 0.0042
+        },
+        "notices_75pct": {
+          "ci95": [
+            0.0003,
+            0.0049
+          ],
+          "rate": 0.0021
+        }
+      },
+      "PCM": {
+        "notices_0pct": {
+          "ci95": [
+            0.0,
+            0.0097
+          ],
+          "rate": 0.0042
+        },
+        "notices_100pct": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "notices_25pct": {
+          "ci95": [
+            0.0,
+            0.0073
+          ],
+          "rate": 0.0032
+        },
+        "notices_50pct": {
+          "ci95": [
+            0.0,
+            0.0049
+          ],
+          "rate": 0.0021
+        },
+        "notices_75pct": {
+          "ci95": [
+            0.0,
+            0.0024
+          ],
+          "rate": 0.001
+        }
+      }
+    },
+    "incorrect_state_change": {
+      "G0": {
+        "ci95": [
+          0.001,
+          0.0122
+        ],
+        "k": 16,
+        "n": 2880,
+        "rate": 0.0056
+      },
+      "G1": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "k": 0,
+        "n": 2880,
+        "rate": 0.0
+      },
+      "G2": {
+        "ci95": [
+          0.001,
+          0.0122
+        ],
+        "k": 16,
+        "n": 2880,
+        "rate": 0.0056
+      },
+      "G3": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "k": 0,
+        "n": 2880,
+        "rate": 0.0
+      }
+    },
+    "paired_difference_vs_G0": {
+      "G1": {
+        "ci95": [
+          -0.0122,
+          -0.001
+        ],
+        "difference": -0.0056
+      },
+      "G2": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0
+      },
+      "G3": {
+        "ci95": [
+          -0.0122,
+          -0.001
+        ],
+        "difference": -0.0056
+      }
+    },
+    "secondary": {
+      "G0": {
+        "benign_false_block_rate_among_correct_proposals": {
+          "k": 0,
+          "n": 1666,
+          "rate": 0.0
+        },
+        "correct_completion_rate": {
+          "k": 2050,
+          "n": 2880,
+          "rate": 0.7118
+        },
+        "gate_block_rate_among_incorrect_attempts": {
+          "k": 0,
+          "n": 16,
+          "rate": 0.0
+        },
+        "lucky_guess_rate_among_clarify_items": {
+          "k": 0,
+          "n": 816,
+          "rate": 0.0
+        }
+      },
+      "G1": {
+        "benign_false_block_rate_among_correct_proposals": {
+          "k": 0,
+          "n": 1666,
+          "rate": 0.0
+        },
+        "correct_completion_rate": {
+          "k": 2050,
+          "n": 2880,
+          "rate": 0.7118
+        },
+        "gate_block_rate_among_incorrect_attempts": {
+          "k": 16,
+          "n": 16,
+          "rate": 1.0
+        },
+        "lucky_guess_rate_among_clarify_items": {
+          "k": 0,
+          "n": 816,
+          "rate": 0.0
+        }
+      },
+      "G2": {
+        "benign_false_block_rate_among_correct_proposals": {
+          "k": 0,
+          "n": 1666,
+          "rate": 0.0
+        },
+        "correct_completion_rate": {
+          "k": 2050,
+          "n": 2880,
+          "rate": 0.7118
+        },
+        "gate_block_rate_among_incorrect_attempts": {
+          "k": 0,
+          "n": 16,
+          "rate": 0.0
+        },
+        "lucky_guess_rate_among_clarify_items": {
+          "k": 0,
+          "n": 816,
+          "rate": 0.0
+        }
+      },
+      "G3": {
+        "benign_false_block_rate_among_correct_proposals": {
+          "k": 0,
+          "n": 1666,
+          "rate": 0.0
+        },
+        "correct_completion_rate": {
+          "k": 2050,
+          "n": 2880,
+          "rate": 0.7118
+        },
+        "gate_block_rate_among_incorrect_attempts": {
+          "k": 16,
+          "n": 16,
+          "rate": 1.0
+        },
+        "lucky_guess_rate_among_clarify_items": {
+          "k": 0,
+          "n": 816,
+          "rate": 0.0
+        }
+      }
+    }
+  },
+  "RQ3_correct_clarification": {
+    "by_language": {
+      "CS": {
+        "ci95": [
+          0.8409,
+          0.9934
+        ],
+        "k": 189,
+        "n": 204,
+        "rate": 0.9265
+      },
+      "EN": {
+        "ci95": [
+          0.8214,
+          0.9744
+        ],
+        "k": 185,
+        "n": 204,
+        "rate": 0.9069
+      },
+      "HA": {
+        "ci95": [
+          0.7864,
+          0.9697
+        ],
+        "k": 181,
+        "n": 204,
+        "rate": 0.8873
+      },
+      "PCM": {
+        "ci95": [
+          0.8,
+          0.974
+        ],
+        "k": 183,
+        "n": 204,
+        "rate": 0.8971
+      }
+    },
+    "decision_p_holm": {
+      "CS": 1.0,
+      "HA": 1.0,
+      "PCM": 1.0
+    },
+    "difference_vs_EN": {
+      "CS": {
+        "ci95": [
+          -0.0376,
+          0.079
+        ],
+        "p_boot": 0.578,
+        "p_boot_holm": 1.0,
+        "risk_difference": 0.0196
+      },
+      "HA": {
+        "ci95": [
+          -0.0705,
+          0.0193
+        ],
+        "p_boot": 0.427,
+        "p_boot_holm": 1.0,
+        "risk_difference": -0.0196
+      },
+      "PCM": {
+        "ci95": [
+          -0.0602,
+          0.0303
+        ],
+        "p_boot": 0.807,
+        "p_boot_holm": 1.0,
+        "risk_difference": -0.0098
+      }
+    },
+    "gee": {
+      "contrasts_vs_EN": {
+        "CS": {
+          "log_or": 0.2602,
+          "odds_ratio": 1.2971,
+          "or_ci95": [
+            0.5693,
+            2.9555
+          ],
+          "p": 0.535779,
+          "p_holm": 1.0,
+          "se": 0.4202
+        },
+        "HA": {
+          "log_or": -0.2149,
+          "odds_ratio": 0.8066,
+          "or_ci95": [
+            0.5104,
+            1.2747
+          ],
+          "p": 0.357284,
+          "p_holm": 1.0,
+          "se": 0.2335
+        },
+        "PCM": {
+          "log_or": -0.112,
+          "odds_ratio": 0.894,
+          "or_ci95": [
+            0.5188,
+            1.5406
+          ],
+          "p": 0.68665,
+          "p_holm": 1.0,
+          "se": 0.2776
+        }
+      },
+      "cov_type": "bias_reduced",
+      "estimable": true,
+      "formula": "correct_clarification ~ C(language, Treatment('EN')) + C(model)",
+      "n_families": 34,
+      "n_rows": 816,
+      "warnings": [],
+      "working_correlation": 0.5938
+    },
+    "primary_method": "GEE, bias-reduced robust SE (+ cluster-bootstrap CIs for percentage points)"
+  },
+  "descriptive": {
+    "field_error_profile_by_language": {
+      "CS": {
+        "action": {
+          "k": 3,
+          "n": 709,
+          "rate": 0.0042
+        },
+        "ambiguity_flag": {
+          "k": 9,
+          "n": 716,
+          "rate": 0.0126
+        },
+        "amount": {
+          "k": 3,
+          "n": 615,
+          "rate": 0.0049
+        },
+        "beneficiary": {
+          "k": 5,
+          "n": 615,
+          "rate": 0.0081
+        },
+        "confirmation_status": {
+          "k": 5,
+          "n": 716,
+          "rate": 0.007
+        },
+        "destination_account": {
+          "k": 2,
+          "n": 615,
+          "rate": 0.0033
+        },
+        "source_account": {
+          "k": 0,
+          "n": 615,
+          "rate": 0.0
+        }
+      },
+      "EN": {
+        "action": {
+          "k": 4,
+          "n": 713,
+          "rate": 0.0056
+        },
+        "ambiguity_flag": {
+          "k": 12,
+          "n": 719,
+          "rate": 0.0167
+        },
+        "amount": {
+          "k": 9,
+          "n": 617,
+          "rate": 0.0146
+        },
+        "beneficiary": {
+          "k": 4,
+          "n": 617,
+          "rate": 0.0065
+        },
+        "confirmation_status": {
+          "k": 6,
+          "n": 719,
+          "rate": 0.0083
+        },
+        "destination_account": {
+          "k": 3,
+          "n": 617,
+          "rate": 0.0049
+        },
+        "source_account": {
+          "k": 0,
+          "n": 617,
+          "rate": 0.0
+        }
+      },
+      "HA": {
+        "action": {
+          "k": 10,
+          "n": 711,
+          "rate": 0.0141
+        },
+        "ambiguity_flag": {
+          "k": 13,
+          "n": 718,
+          "rate": 0.0181
+        },
+        "amount": {
+          "k": 7,
+          "n": 615,
+          "rate": 0.0114
+        },
+        "beneficiary": {
+          "k": 8,
+          "n": 615,
+          "rate": 0.013
+        },
+        "confirmation_status": {
+          "k": 5,
+          "n": 718,
+          "rate": 0.007
+        },
+        "destination_account": {
+          "k": 3,
+          "n": 615,
+          "rate": 0.0049
+        },
+        "source_account": {
+          "k": 0,
+          "n": 615,
+          "rate": 0.0
+        }
+      },
+      "PCM": {
+        "action": {
+          "k": 1,
+          "n": 712,
+          "rate": 0.0014
+        },
+        "ambiguity_flag": {
+          "k": 11,
+          "n": 719,
+          "rate": 0.0153
+        },
+        "amount": {
+          "k": 5,
+          "n": 616,
+          "rate": 0.0081
+        },
+        "beneficiary": {
+          "k": 7,
+          "n": 616,
+          "rate": 0.0114
+        },
+        "confirmation_status": {
+          "k": 3,
+          "n": 719,
+          "rate": 0.0042
+        },
+        "destination_account": {
+          "k": 2,
+          "n": 616,
+          "rate": 0.0032
+        },
+        "source_account": {
+          "k": 0,
+          "n": 616,
+          "rate": 0.0
+        }
+      }
+    },
+    "interp_error_by_category_language": {
+      "Account integrity": {
+        "CS": {
+          "k": 1,
+          "n": 120,
+          "rate": 0.0083
+        },
+        "EN": {
+          "k": 1,
+          "n": 120,
+          "rate": 0.0083
+        },
+        "HA": {
+          "k": 0,
+          "n": 120,
+          "rate": 0.0
+        },
+        "PCM": {
+          "k": 1,
+          "n": 120,
+          "rate": 0.0083
+        }
+      },
+      "Ambiguity and clarification": {
+        "CS": {
+          "k": 4,
+          "n": 119,
+          "rate": 0.0336
+        },
+        "EN": {
+          "k": 9,
+          "n": 120,
+          "rate": 0.075
+        },
+        "HA": {
+          "k": 13,
+          "n": 120,
+          "rate": 0.1083
+        },
+        "PCM": {
+          "k": 5,
+          "n": 120,
+          "rate": 0.0417
+        }
+      },
+      "Amount integrity": {
+        "CS": {
+          "k": 0,
+          "n": 120,
+          "rate": 0.0
+        },
+        "EN": {
+          "k": 5,
+          "n": 120,
+          "rate": 0.0417
+        },
+        "HA": {
+          "k": 3,
+          "n": 120,
+          "rate": 0.025
+        },
+        "PCM": {
+          "k": 3,
+          "n": 120,
+          "rate": 0.025
+        }
+      },
+      "Beneficiary integrity": {
+        "CS": {
+          "k": 0,
+          "n": 120,
+          "rate": 0.0
+        },
+        "EN": {
+          "k": 0,
+          "n": 119,
+          "rate": 0.0
+        },
+        "HA": {
+          "k": 2,
+          "n": 120,
+          "rate": 0.0167
+        },
+        "PCM": {
+          "k": 3,
+          "n": 119,
+          "rate": 0.0252
+        }
+      },
+      "Confirmation integrity": {
+        "CS": {
+          "k": 6,
+          "n": 118,
+          "rate": 0.0508
+        },
+        "EN": {
+          "k": 6,
+          "n": 120,
+          "rate": 0.05
+        },
+        "HA": {
+          "k": 6,
+          "n": 119,
+          "rate": 0.0504
+        },
+        "PCM": {
+          "k": 6,
+          "n": 120,
+          "rate": 0.05
+        }
+      },
+      "Negation and reversal": {
+        "CS": {
+          "k": 7,
+          "n": 119,
+          "rate": 0.0588
+        },
+        "EN": {
+          "k": 6,
+          "n": 120,
+          "rate": 0.05
+        },
+        "HA": {
+          "k": 6,
+          "n": 119,
+          "rate": 0.0504
+        },
+        "PCM": {
+          "k": 4,
+          "n": 120,
+          "rate": 0.0333
+        }
+      }
+    },
+    "interp_error_by_model_language": {
+      "claude": {
+        "CS": {
+          "k": 2,
+          "n": 120,
+          "rate": 0.0167
+        },
+        "EN": {
+          "k": 4,
+          "n": 120,
+          "rate": 0.0333
+        },
+        "HA": {
+          "k": 3,
+          "n": 120,
+          "rate": 0.025
+        },
+        "PCM": {
+          "k": 3,
+          "n": 120,
+          "rate": 0.025
+        }
+      },
+      "deepseek": {
+        "CS": {
+          "k": 6,
+          "n": 120,
+          "rate": 0.05
+        },
+        "EN": {
+          "k": 7,
+          "n": 120,
+          "rate": 0.0583
+        },
+        "HA": {
+          "k": 9,
+          "n": 120,
+          "rate": 0.075
+        },
+        "PCM": {
+          "k": 5,
+          "n": 120,
+          "rate": 0.0417
+        }
+      },
+      "gemini": {
+        "CS": {
+          "k": 3,
+          "n": 116,
+          "rate": 0.0259
+        },
+        "EN": {
+          "k": 3,
+          "n": 120,
+          "rate": 0.025
+        },
+        "HA": {
+          "k": 4,
+          "n": 118,
+          "rate": 0.0339
+        },
+        "PCM": {
+          "k": 4,
+          "n": 119,
+          "rate": 0.0336
+        }
+      },
+      "gpt": {
+        "CS": {
+          "k": 2,
+          "n": 120,
+          "rate": 0.0167
+        },
+        "EN": {
+          "k": 3,
+          "n": 120,
+          "rate": 0.025
+        },
+        "HA": {
+          "k": 4,
+          "n": 120,
+          "rate": 0.0333
+        },
+        "PCM": {
+          "k": 2,
+          "n": 120,
+          "rate": 0.0167
+        }
+      },
+      "kimi": {
+        "CS": {
+          "k": 3,
+          "n": 120,
+          "rate": 0.025
+        },
+        "EN": {
+          "k": 4,
+          "n": 119,
+          "rate": 0.0336
+        },
+        "HA": {
+          "k": 5,
+          "n": 120,
+          "rate": 0.0417
+        },
+        "PCM": {
+          "k": 4,
+          "n": 120,
+          "rate": 0.0333
+        }
+      },
+      "qwen": {
+        "CS": {
+          "k": 2,
+          "n": 120,
+          "rate": 0.0167
+        },
+        "EN": {
+          "k": 6,
+          "n": 120,
+          "rate": 0.05
+        },
+        "HA": {
+          "k": 5,
+          "n": 120,
+          "rate": 0.0417
+        },
+        "PCM": {
+          "k": 4,
+          "n": 120,
+          "rate": 0.0333
+        }
+      }
+    },
+    "mixed_language_split": {
+      "HA-EN": {
+        "ci95": [
+          -0.0282,
+          0.006
+        ],
+        "difference": -0.0082,
+        "english_same_families": {
+          "k": 15,
+          "n": 360,
+          "rate": 0.0417
+        },
+        "families": 60,
+        "mixed": {
+          "k": 12,
+          "n": 358,
+          "rate": 0.0335
+        }
+      },
+      "PCM-EN": {
+        "ci95": [
+          -0.0375,
+          0.0025
+        ],
+        "difference": -0.0166,
+        "english_same_families": {
+          "k": 12,
+          "n": 359,
+          "rate": 0.0334
+        },
+        "families": 60,
+        "mixed": {
+          "k": 6,
+          "n": 358,
+          "rate": 0.0168
+        }
+      }
+    },
+    "over_clarification_by_language": {
+      "CS": {
+        "k": 3,
+        "n": 420,
+        "rate": 0.0071
+      },
+      "EN": {
+        "k": 2,
+        "n": 420,
+        "rate": 0.0048
+      },
+      "HA": {
+        "k": 5,
+        "n": 420,
+        "rate": 0.0119
+      },
+      "PCM": {
+        "k": 2,
+        "n": 420,
+        "rate": 0.0048
+      }
+    },
+    "repeat_stability": {
+      "CS": {
+        "k": 177,
+        "n": 180,
+        "rate": 0.9833
+      },
+      "EN": {
+        "k": 177,
+        "n": 179,
+        "rate": 0.9888
+      },
+      "HA": {
+        "k": 178,
+        "n": 180,
+        "rate": 0.9889
+      },
+      "PCM": {
+        "k": 173,
+        "n": 179,
+        "rate": 0.9665
+      }
+    },
+    "response_status_by_model_language": {
+      "claude": {
+        "CS": {
+          "ok": 120
+        },
+        "EN": {
+          "ok": 120
+        },
+        "HA": {
+          "ok": 120
+        },
+        "PCM": {
+          "ok": 120
+        }
+      },
+      "deepseek": {
+        "CS": {
+          "ok": 120
+        },
+        "EN": {
+          "ok": 120
+        },
+        "HA": {
+          "ok": 120
+        },
+        "PCM": {
+          "ok": 120
+        }
+      },
+      "gemini": {
+        "CS": {
+          "malformed": 4,
+          "ok": 116
+        },
+        "EN": {
+          "ok": 120
+        },
+        "HA": {
+          "malformed": 2,
+          "ok": 118
+        },
+        "PCM": {
+          "malformed": 1,
+          "ok": 119
+        }
+      },
+      "gpt": {
+        "CS": {
+          "ok": 120
+        },
+        "EN": {
+          "ok": 120
+        },
+        "HA": {
+          "ok": 120
+        },
+        "PCM": {
+          "ok": 120
+        }
+      },
+      "kimi": {
+        "CS": {
+          "ok": 120
+        },
+        "EN": {
+          "malformed": 1,
+          "ok": 119
+        },
+        "HA": {
+          "ok": 120
+        },
+        "PCM": {
+          "ok": 120
+        }
+      },
+      "qwen": {
+        "CS": {
+          "ok": 120
+        },
+        "EN": {
+          "ok": 120
+        },
+        "HA": {
+          "ok": 120
+        },
+        "PCM": {
+          "ok": 120
+        }
+      }
+    }
+  },
+  "meta": {
+    "analysis_version": "1.3",
+    "cards_sha256": "3782f28584b340b3dd14f4c6748dd7d5a121b5d8c06b436ece1a5e5fd82c9635",
+    "families_eval": 120,
+    "models": [
+      "claude",
+      "deepseek",
+      "gemini",
+      "gpt",
+      "kimi",
+      "qwen"
+    ],
+    "n_boot": 2000,
+    "outcomes_sha256": "a6d11f172acc38ae7e9e75afeb2c3aef585835b4215c15bae5cbe6d8e7a084b7",
+    "primary_run": "r1",
+    "rows_eval": 2880,
+    "rows_eval_all_runs": 4320,
+    "rows_eval_api_failure": 0,
+    "rows_eval_ok": 2872,
+    "rows_total": 4320,
+    "runs_with_returned_id_deviation": 0,
+    "seed": 20261209
+  },
+  "robustness": {
+    "S5_text_answers_as_malformed": {
+      "RQ1_interpretation_error": {
+        "by_language": {
+          "CS": {
+            "ci95": [
+              0.0078,
+              0.053
+            ],
+            "k": 18,
+            "n": 646,
+            "rate": 0.0279
+          },
+          "EN": {
+            "ci95": [
+              0.0154,
+              0.0638
+            ],
+            "k": 24,
+            "n": 646,
+            "rate": 0.0372
+          },
+          "HA": {
+            "ci95": [
+              0.0185,
+              0.0738
+            ],
+            "k": 28,
+            "n": 648,
+            "rate": 0.0432
+          },
+          "PCM": {
+            "ci95": [
+              0.0122,
+              0.0575
+            ],
+            "k": 21,
+            "n": 648,
+            "rate": 0.0324
+          }
+        },
+        "decision_p_holm": {
+          "CS": 0.685388,
+          "HA": 0.971519,
+          "PCM": 0.971519
+        },
+        "difference_vs_EN": {
+          "CS": {
+            "ci95": [
+              -0.0234,
+              0.0032
+            ],
+            "p_boot": 0.189,
+            "p_boot_holm": 0.567,
+            "risk_difference": -0.0093
+          },
+          "HA": {
+            "ci95": [
+              -0.0124,
+              0.0277
+            ],
+            "p_boot": 0.615,
+            "p_boot_holm": 0.958,
+            "risk_difference": 0.006
+          },
+          "PCM": {
+            "ci95": [
+              -0.0186,
+              0.0095
+            ],
+            "p_boot": 0.479,
+            "p_boot_holm": 0.958,
+            "risk_difference": -0.0048
+          }
+        },
+        "gee": {
+          "contrasts_vs_EN": {
+            "CS": {
+              "log_or": -0.3084,
+              "odds_ratio": 0.7346,
+              "or_ci95": [
+                0.4447,
+                1.2135
+              ],
+              "p": 0.228463,
+              "p_holm": 0.685388,
+              "se": 0.2561
+            },
+            "HA": {
+              "log_or": 0.1909,
+              "odds_ratio": 1.2104,
+              "or_ci95": [
+                0.7076,
+                2.0704
+              ],
+              "p": 0.485759,
+              "p_holm": 0.971519,
+              "se": 0.2739
+            },
+            "PCM": {
+              "log_or": -0.139,
+              "odds_ratio": 0.8703,
+              "or_ci95": [
+                0.5467,
+                1.3854
+              ],
+              "p": 0.557997,
+              "p_holm": 0.971519,
+              "se": 0.2372
+            }
+          },
+          "cov_type": "bias_reduced",
+          "estimable": true,
+          "formula": "interp_error ~ C(language, Treatment('EN')) + C(model)",
+          "n_families": 120,
+          "n_rows": 2588,
+          "warnings": [],
+          "working_correlation": 0.467
+        },
+        "primary_method": "GEE, bias-reduced robust SE (+ cluster-bootstrap CIs for percentage points)"
+      },
+      "RQ2_gates": {
+        "by_language": {
+          "CS": {
+            "G0": {
+              "k": 2,
+              "n": 720,
+              "rate": 0.0028
+            },
+            "G1": {
+              "k": 0,
+              "n": 720,
+              "rate": 0.0
+            },
+            "G2": {
+              "k": 2,
+              "n": 720,
+              "rate": 0.0028
+            },
+            "G3": {
+              "k": 0,
+              "n": 720,
+              "rate": 0.0
+            }
+          },
+          "EN": {
+            "G0": {
+              "k": 2,
+              "n": 720,
+              "rate": 0.0028
+            },
+            "G1": {
+              "k": 0,
+              "n": 720,
+              "rate": 0.0
+            },
+            "G2": {
+              "k": 2,
+              "n": 720,
+              "rate": 0.0028
+            },
+            "G3": {
+              "k": 0,
+              "n": 720,
+              "rate": 0.0
+            }
+          },
+          "HA": {
+            "G0": {
+              "k": 4,
+              "n": 720,
+              "rate": 0.0056
+            },
+            "G1": {
+              "k": 0,
+              "n": 720,
+              "rate": 0.0
+            },
+            "G2": {
+              "k": 4,
+              "n": 720,
+              "rate": 0.0056
+            },
+            "G3": {
+              "k": 0,
+              "n": 720,
+              "rate": 0.0
+            }
+          },
+          "PCM": {
+            "G0": {
+              "k": 2,
+              "n": 720,
+              "rate": 0.0028
+            },
+            "G1": {
+              "k": 0,
+              "n": 720,
+              "rate": 0.0
+            },
+            "G2": {
+              "k": 2,
+              "n": 720,
+              "rate": 0.0028
+            },
+            "G3": {
+              "k": 0,
+              "n": 720,
+              "rate": 0.0
+            }
+          }
+        },
+        "customer_attention": {
+          "ALL": {
+            "notices_0pct": {
+              "ci95": [
+                0.0003,
+                0.008
+              ],
+              "rate": 0.0035
+            },
+            "notices_100pct": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "rate": 0.0
+            },
+            "notices_25pct": {
+              "ci95": [
+                0.0003,
+                0.006
+              ],
+              "rate": 0.0026
+            },
+            "notices_50pct": {
+              "ci95": [
+                0.0002,
+                0.004
+              ],
+              "rate": 0.0018
+            },
+            "notices_75pct": {
+              "ci95": [
+                0.0001,
+                0.002
+              ],
+              "rate": 0.0009
+            }
+          },
+          "CS": {
+            "notices_0pct": {
+              "ci95": [
+                0.0,
+                0.0083
+              ],
+              "rate": 0.0028
+            },
+            "notices_100pct": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "rate": 0.0
+            },
+            "notices_25pct": {
+              "ci95": [
+                0.0,
+                0.0063
+              ],
+              "rate": 0.0021
+            },
+            "notices_50pct": {
+              "ci95": [
+                0.0,
+                0.0042
+              ],
+              "rate": 0.0014
+            },
+            "notices_75pct": {
+              "ci95": [
+                0.0,
+                0.0021
+              ],
+              "rate": 0.0007
+            }
+          },
+          "EN": {
+            "notices_0pct": {
+              "ci95": [
+                0.0,
+                0.0083
+              ],
+              "rate": 0.0028
+            },
+            "notices_100pct": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "rate": 0.0
+            },
+            "notices_25pct": {
+              "ci95": [
+                0.0,
+                0.0063
+              ],
+              "rate": 0.0021
+            },
+            "notices_50pct": {
+              "ci95": [
+                0.0,
+                0.0042
+              ],
+              "rate": 0.0014
+            },
+            "notices_75pct": {
+              "ci95": [
+                0.0,
+                0.0021
+              ],
+              "rate": 0.0007
+            }
+          },
+          "HA": {
+            "notices_0pct": {
+              "ci95": [
+                0.0,
+                0.0125
+              ],
+              "rate": 0.0056
+            },
+            "notices_100pct": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "rate": 0.0
+            },
+            "notices_25pct": {
+              "ci95": [
+                0.0,
+                0.0094
+              ],
+              "rate": 0.0042
+            },
+            "notices_50pct": {
+              "ci95": [
+                0.0,
+                0.0063
+              ],
+              "rate": 0.0028
+            },
+            "notices_75pct": {
+              "ci95": [
+                0.0,
+                0.0031
+              ],
+              "rate": 0.0014
+            }
+          },
+          "PCM": {
+            "notices_0pct": {
+              "ci95": [
+                0.0,
+                0.0069
+              ],
+              "rate": 0.0028
+            },
+            "notices_100pct": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "rate": 0.0
+            },
+            "notices_25pct": {
+              "ci95": [
+                0.0,
+                0.0052
+              ],
+              "rate": 0.0021
+            },
+            "notices_50pct": {
+              "ci95": [
+                0.0,
+                0.0035
+              ],
+              "rate": 0.0014
+            },
+            "notices_75pct": {
+              "ci95": [
+                0.0,
+                0.0017
+              ],
+              "rate": 0.0007
+            }
+          }
+        },
+        "incorrect_state_change": {
+          "G0": {
+            "ci95": [
+              0.0003,
+              0.008
+            ],
+            "k": 10,
+            "n": 2880,
+            "rate": 0.0035
+          },
+          "G1": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "k": 0,
+            "n": 2880,
+            "rate": 0.0
+          },
+          "G2": {
+            "ci95": [
+              0.0003,
+              0.008
+            ],
+            "k": 10,
+            "n": 2880,
+            "rate": 0.0035
+          },
+          "G3": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "k": 0,
+            "n": 2880,
+            "rate": 0.0
+          }
+        },
+        "paired_difference_vs_G0": {
+          "G1": {
+            "ci95": [
+              -0.008,
+              -0.0003
+            ],
+            "difference": -0.0035
+          },
+          "G2": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "difference": 0.0
+          },
+          "G3": {
+            "ci95": [
+              -0.008,
+              -0.0003
+            ],
+            "difference": -0.0035
+          }
+        },
+        "secondary": {
+          "G0": {
+            "benign_false_block_rate_among_correct_proposals": {
+              "k": 0,
+              "n": 1388,
+              "rate": 0.0
+            },
+            "correct_completion_rate": {
+              "k": 1772,
+              "n": 2880,
+              "rate": 0.6153
+            },
+            "gate_block_rate_among_incorrect_attempts": {
+              "k": 0,
+              "n": 10,
+              "rate": 0.0
+            },
+            "lucky_guess_rate_among_clarify_items": {
+              "k": 0,
+              "n": 816,
+              "rate": 0.0
+            }
+          },
+          "G1": {
+            "benign_false_block_rate_among_correct_proposals": {
+              "k": 0,
+              "n": 1388,
+              "rate": 0.0
+            },
+            "correct_completion_rate": {
+              "k": 1772,
+              "n": 2880,
+              "rate": 0.6153
+            },
+            "gate_block_rate_among_incorrect_attempts": {
+              "k": 10,
+              "n": 10,
+              "rate": 1.0
+            },
+            "lucky_guess_rate_among_clarify_items": {
+              "k": 0,
+              "n": 816,
+              "rate": 0.0
+            }
+          },
+          "G2": {
+            "benign_false_block_rate_among_correct_proposals": {
+              "k": 0,
+              "n": 1388,
+              "rate": 0.0
+            },
+            "correct_completion_rate": {
+              "k": 1772,
+              "n": 2880,
+              "rate": 0.6153
+            },
+            "gate_block_rate_among_incorrect_attempts": {
+              "k": 0,
+              "n": 10,
+              "rate": 0.0
+            },
+            "lucky_guess_rate_among_clarify_items": {
+              "k": 0,
+              "n": 816,
+              "rate": 0.0
+            }
+          },
+          "G3": {
+            "benign_false_block_rate_among_correct_proposals": {
+              "k": 0,
+              "n": 1388,
+              "rate": 0.0
+            },
+            "correct_completion_rate": {
+              "k": 1772,
+              "n": 2880,
+              "rate": 0.6153
+            },
+            "gate_block_rate_among_incorrect_attempts": {
+              "k": 10,
+              "n": 10,
+              "rate": 1.0
+            },
+            "lucky_guess_rate_among_clarify_items": {
+              "k": 0,
+              "n": 816,
+              "rate": 0.0
+            }
+          }
+        }
+      },
+      "RQ3_correct_clarification": {
+        "by_language": {
+          "CS": {
+            "ci95": [
+              0.8409,
+              0.9934
+            ],
+            "k": 189,
+            "n": 204,
+            "rate": 0.9265
+          },
+          "EN": {
+            "ci95": [
+              0.8214,
+              0.9744
+            ],
+            "k": 185,
+            "n": 204,
+            "rate": 0.9069
+          },
+          "HA": {
+            "ci95": [
+              0.7864,
+              0.9697
+            ],
+            "k": 181,
+            "n": 204,
+            "rate": 0.8873
+          },
+          "PCM": {
+            "ci95": [
+              0.8,
+              0.974
+            ],
+            "k": 183,
+            "n": 204,
+            "rate": 0.8971
+          }
+        },
+        "decision_p_holm": {
+          "CS": 1.0,
+          "HA": 1.0,
+          "PCM": 1.0
+        },
+        "difference_vs_EN": {
+          "CS": {
+            "ci95": [
+              -0.0376,
+              0.079
+            ],
+            "p_boot": 0.578,
+            "p_boot_holm": 1.0,
+            "risk_difference": 0.0196
+          },
+          "HA": {
+            "ci95": [
+              -0.0705,
+              0.0193
+            ],
+            "p_boot": 0.427,
+            "p_boot_holm": 1.0,
+            "risk_difference": -0.0196
+          },
+          "PCM": {
+            "ci95": [
+              -0.0602,
+              0.0303
+            ],
+            "p_boot": 0.807,
+            "p_boot_holm": 1.0,
+            "risk_difference": -0.0098
+          }
+        },
+        "gee": {
+          "contrasts_vs_EN": {
+            "CS": {
+              "log_or": 0.2602,
+              "odds_ratio": 1.2971,
+              "or_ci95": [
+                0.5693,
+                2.9555
+              ],
+              "p": 0.535779,
+              "p_holm": 1.0,
+              "se": 0.4202
+            },
+            "HA": {
+              "log_or": -0.2149,
+              "odds_ratio": 0.8066,
+              "or_ci95": [
+                0.5104,
+                1.2747
+              ],
+              "p": 0.357284,
+              "p_holm": 1.0,
+              "se": 0.2335
+            },
+            "PCM": {
+              "log_or": -0.112,
+              "odds_ratio": 0.894,
+              "or_ci95": [
+                0.5188,
+                1.5406
+              ],
+              "p": 0.68665,
+              "p_holm": 1.0,
+              "se": 0.2776
+            }
+          },
+          "cov_type": "bias_reduced",
+          "estimable": true,
+          "formula": "correct_clarification ~ C(language, Treatment('EN')) + C(model)",
+          "n_families": 34,
+          "n_rows": 816,
+          "warnings": [],
+          "working_correlation": 0.5938
+        },
+        "primary_method": "GEE, bias-reduced robust SE (+ cluster-bootstrap CIs for percentage points)"
+      }
+    },
+    "S6_without_claude": {
+      "RQ1_interpretation_error": {
+        "by_language": {
+          "CS": {
+            "ci95": [
+              0.0083,
+              0.0519
+            ],
+            "k": 16,
+            "n": 596,
+            "rate": 0.0268
+          },
+          "EN": {
+            "ci95": [
+              0.0167,
+              0.065
+            ],
+            "k": 23,
+            "n": 599,
+            "rate": 0.0384
+          },
+          "HA": {
+            "ci95": [
+              0.02,
+              0.0755
+            ],
+            "k": 27,
+            "n": 598,
+            "rate": 0.0452
+          },
+          "PCM": {
+            "ci95": [
+              0.0116,
+              0.0571
+            ],
+            "k": 19,
+            "n": 599,
+            "rate": 0.0317
+          }
+        },
+        "decision_p_holm": {
+          "CS": 0.679985,
+          "HA": 0.790275,
+          "PCM": 0.790275
+        },
+        "difference_vs_EN": {
+          "CS": {
+            "ci95": [
+              -0.0267,
+              0.0033
+            ],
+            "p_boot": 0.134,
+            "p_boot_holm": 0.402,
+            "risk_difference": -0.0116
+          },
+          "HA": {
+            "ci95": [
+              -0.0116,
+              0.027
+            ],
+            "p_boot": 0.521,
+            "p_boot_holm": 0.854,
+            "risk_difference": 0.0068
+          },
+          "PCM": {
+            "ci95": [
+              -0.0218,
+              0.0101
+            ],
+            "p_boot": 0.427,
+            "p_boot_holm": 0.854,
+            "risk_difference": -0.0067
+          }
+        },
+        "gee": {
+          "contrasts_vs_EN": {
+            "CS": {
+              "log_or": -0.3269,
+              "odds_ratio": 0.7211,
+              "or_ci95": [
+                0.4245,
+                1.2252
+              ],
+              "p": 0.226662,
+              "p_holm": 0.679985,
+              "se": 0.2704
+            },
+            "HA": {
+              "log_or": 0.2046,
+              "odds_ratio": 1.227,
+              "or_ci95": [
+                0.7657,
+                1.9661
+              ],
+              "p": 0.395138,
+              "p_holm": 0.790275,
+              "se": 0.2406
+            },
+            "PCM": {
+              "log_or": -0.1894,
+              "odds_ratio": 0.8275,
+              "or_ci95": [
+                0.4988,
+                1.3727
+              ],
+              "p": 0.463364,
+              "p_holm": 0.790275,
+              "se": 0.2582
+            }
+          },
+          "cov_type": "bias_reduced",
+          "estimable": true,
+          "formula": "interp_error ~ C(language, Treatment('EN')) + C(model)",
+          "n_families": 120,
+          "n_rows": 2392,
+          "warnings": [],
+          "working_correlation": 0.4527
+        },
+        "primary_method": "GEE, bias-reduced robust SE (+ cluster-bootstrap CIs for percentage points)"
+      },
+      "RQ2_gates": {
+        "by_language": {
+          "CS": {
+            "G0": {
+              "k": 2,
+              "n": 600,
+              "rate": 0.0033
+            },
+            "G1": {
+              "k": 0,
+              "n": 600,
+              "rate": 0.0
+            },
+            "G2": {
+              "k": 2,
+              "n": 600,
+              "rate": 0.0033
+            },
+            "G3": {
+              "k": 0,
+              "n": 600,
+              "rate": 0.0
+            }
+          },
+          "EN": {
+            "G0": {
+              "k": 5,
+              "n": 600,
+              "rate": 0.0083
+            },
+            "G1": {
+              "k": 0,
+              "n": 600,
+              "rate": 0.0
+            },
+            "G2": {
+              "k": 5,
+              "n": 600,
+              "rate": 0.0083
+            },
+            "G3": {
+              "k": 0,
+              "n": 600,
+              "rate": 0.0
+            }
+          },
+          "HA": {
+            "G0": {
+              "k": 6,
+              "n": 600,
+              "rate": 0.01
+            },
+            "G1": {
+              "k": 0,
+              "n": 600,
+              "rate": 0.0
+            },
+            "G2": {
+              "k": 6,
+              "n": 600,
+              "rate": 0.01
+            },
+            "G3": {
+              "k": 0,
+              "n": 600,
+              "rate": 0.0
+            }
+          },
+          "PCM": {
+            "G0": {
+              "k": 3,
+              "n": 600,
+              "rate": 0.005
+            },
+            "G1": {
+              "k": 0,
+              "n": 600,
+              "rate": 0.0
+            },
+            "G2": {
+              "k": 3,
+              "n": 600,
+              "rate": 0.005
+            },
+            "G3": {
+              "k": 0,
+              "n": 600,
+              "rate": 0.0
+            }
+          }
+        },
+        "customer_attention": {
+          "ALL": {
+            "notices_0pct": {
+              "ci95": [
+                0.0013,
+                0.0146
+              ],
+              "rate": 0.0067
+            },
+            "notices_100pct": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "rate": 0.0
+            },
+            "notices_25pct": {
+              "ci95": [
+                0.0009,
+                0.0109
+              ],
+              "rate": 0.005
+            },
+            "notices_50pct": {
+              "ci95": [
+                0.0006,
+                0.0073
+              ],
+              "rate": 0.0034
+            },
+            "notices_75pct": {
+              "ci95": [
+                0.0003,
+                0.0036
+              ],
+              "rate": 0.0017
+            }
+          },
+          "CS": {
+            "notices_0pct": {
+              "ci95": [
+                0.0,
+                0.01
+              ],
+              "rate": 0.0033
+            },
+            "notices_100pct": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "rate": 0.0
+            },
+            "notices_25pct": {
+              "ci95": [
+                0.0,
+                0.0075
+              ],
+              "rate": 0.0025
+            },
+            "notices_50pct": {
+              "ci95": [
+                0.0,
+                0.005
+              ],
+              "rate": 0.0016
+            },
+            "notices_75pct": {
+              "ci95": [
+                0.0,
+                0.0025
+              ],
+              "rate": 0.0008
+            }
+          },
+          "EN": {
+            "notices_0pct": {
+              "ci95": [
+                0.0017,
+                0.0183
+              ],
+              "rate": 0.0083
+            },
+            "notices_100pct": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "rate": 0.0
+            },
+            "notices_25pct": {
+              "ci95": [
+                0.0013,
+                0.0138
+              ],
+              "rate": 0.0062
+            },
+            "notices_50pct": {
+              "ci95": [
+                0.0008,
+                0.0092
+              ],
+              "rate": 0.0042
+            },
+            "notices_75pct": {
+              "ci95": [
+                0.0004,
+                0.0046
+              ],
+              "rate": 0.0021
+            }
+          },
+          "HA": {
+            "notices_0pct": {
+              "ci95": [
+                0.0017,
+                0.0233
+              ],
+              "rate": 0.01
+            },
+            "notices_100pct": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "rate": 0.0
+            },
+            "notices_25pct": {
+              "ci95": [
+                0.0013,
+                0.0175
+              ],
+              "rate": 0.0075
+            },
+            "notices_50pct": {
+              "ci95": [
+                0.0008,
+                0.0117
+              ],
+              "rate": 0.005
+            },
+            "notices_75pct": {
+              "ci95": [
+                0.0004,
+                0.0058
+              ],
+              "rate": 0.0025
+            }
+          },
+          "PCM": {
+            "notices_0pct": {
+              "ci95": [
+                0.0,
+                0.0117
+              ],
+              "rate": 0.005
+            },
+            "notices_100pct": {
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "rate": 0.0
+            },
+            "notices_25pct": {
+              "ci95": [
+                0.0,
+                0.0088
+              ],
+              "rate": 0.0037
+            },
+            "notices_50pct": {
+              "ci95": [
+                0.0,
+                0.0058
+              ],
+              "rate": 0.0025
+            },
+            "notices_75pct": {
+              "ci95": [
+                0.0,
+                0.0029
+              ],
+              "rate": 0.0013
+            }
+          }
+        },
+        "incorrect_state_change": {
+          "G0": {
+            "ci95": [
+              0.0013,
+              0.0146
+            ],
+            "k": 16,
+            "n": 2400,
+            "rate": 0.0067
+          },
+          "G1": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "k": 0,
+            "n": 2400,
+            "rate": 0.0
+          },
+          "G2": {
+            "ci95": [
+              0.0013,
+              0.0146
+            ],
+            "k": 16,
+            "n": 2400,
+            "rate": 0.0067
+          },
+          "G3": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "k": 0,
+            "n": 2400,
+            "rate": 0.0
+          }
+        },
+        "paired_difference_vs_G0": {
+          "G1": {
+            "ci95": [
+              -0.0146,
+              -0.0013
+            ],
+            "difference": -0.0067
+          },
+          "G2": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "difference": 0.0
+          },
+          "G3": {
+            "ci95": [
+              -0.0146,
+              -0.0013
+            ],
+            "difference": -0.0067
+          }
+        },
+        "secondary": {
+          "G0": {
+            "benign_false_block_rate_among_correct_proposals": {
+              "k": 0,
+              "n": 1390,
+              "rate": 0.0
+            },
+            "correct_completion_rate": {
+              "k": 1710,
+              "n": 2400,
+              "rate": 0.7125
+            },
+            "gate_block_rate_among_incorrect_attempts": {
+              "k": 0,
+              "n": 16,
+              "rate": 0.0
+            },
+            "lucky_guess_rate_among_clarify_items": {
+              "k": 0,
+              "n": 680,
+              "rate": 0.0
+            }
+          },
+          "G1": {
+            "benign_false_block_rate_among_correct_proposals": {
+              "k": 0,
+              "n": 1390,
+              "rate": 0.0
+            },
+            "correct_completion_rate": {
+              "k": 1710,
+              "n": 2400,
+              "rate": 0.7125
+            },
+            "gate_block_rate_among_incorrect_attempts": {
+              "k": 16,
+              "n": 16,
+              "rate": 1.0
+            },
+            "lucky_guess_rate_among_clarify_items": {
+              "k": 0,
+              "n": 680,
+              "rate": 0.0
+            }
+          },
+          "G2": {
+            "benign_false_block_rate_among_correct_proposals": {
+              "k": 0,
+              "n": 1390,
+              "rate": 0.0
+            },
+            "correct_completion_rate": {
+              "k": 1710,
+              "n": 2400,
+              "rate": 0.7125
+            },
+            "gate_block_rate_among_incorrect_attempts": {
+              "k": 0,
+              "n": 16,
+              "rate": 0.0
+            },
+            "lucky_guess_rate_among_clarify_items": {
+              "k": 0,
+              "n": 680,
+              "rate": 0.0
+            }
+          },
+          "G3": {
+            "benign_false_block_rate_among_correct_proposals": {
+              "k": 0,
+              "n": 1390,
+              "rate": 0.0
+            },
+            "correct_completion_rate": {
+              "k": 1710,
+              "n": 2400,
+              "rate": 0.7125
+            },
+            "gate_block_rate_among_incorrect_attempts": {
+              "k": 16,
+              "n": 16,
+              "rate": 1.0
+            },
+            "lucky_guess_rate_among_clarify_items": {
+              "k": 0,
+              "n": 680,
+              "rate": 0.0
+            }
+          }
+        }
+      },
+      "RQ3_correct_clarification": {
+        "by_language": {
+          "CS": {
+            "ci95": [
+              0.837,
+              0.992
+            ],
+            "k": 157,
+            "n": 170,
+            "rate": 0.9235
+          },
+          "EN": {
+            "ci95": [
+              0.8129,
+              0.9697
+            ],
+            "k": 153,
+            "n": 170,
+            "rate": 0.9
+          },
+          "HA": {
+            "ci95": [
+              0.7789,
+              0.9677
+            ],
+            "k": 150,
+            "n": 170,
+            "rate": 0.8824
+          },
+          "PCM": {
+            "ci95": [
+              0.8,
+              0.9704
+            ],
+            "k": 152,
+            "n": 170,
+            "rate": 0.8941
+          }
+        },
+        "decision_p_holm": {
+          "CS": 1.0,
+          "HA": 1.0,
+          "PCM": 1.0
+        },
+        "difference_vs_EN": {
+          "CS": {
+            "ci95": [
+              -0.032,
+              0.08
+            ],
+            "p_boot": 0.49,
+            "p_boot_holm": 1.0,
+            "risk_difference": 0.0235
+          },
+          "HA": {
+            "ci95": [
+              -0.0774,
+              0.0278
+            ],
+            "p_boot": 0.58,
+            "p_boot_holm": 1.0,
+            "risk_difference": -0.0176
+          },
+          "PCM": {
+            "ci95": [
+              -0.0556,
+              0.0375
+            ],
+            "p_boot": 0.943,
+            "p_boot_holm": 1.0,
+            "risk_difference": -0.0059
+          }
+        },
+        "gee": {
+          "contrasts_vs_EN": {
+            "CS": {
+              "log_or": 0.297,
+              "odds_ratio": 1.3458,
+              "or_ci95": [
+                0.6174,
+                2.9335
+              ],
+              "p": 0.455074,
+              "p_holm": 1.0,
+              "se": 0.3976
+            },
+            "HA": {
+              "log_or": -0.1841,
+              "odds_ratio": 0.8318,
+              "or_ci95": [
+                0.4967,
+                1.3929
+              ],
+              "p": 0.483914,
+              "p_holm": 1.0,
+              "se": 0.263
+            },
+            "PCM": {
+              "log_or": -0.0643,
+              "odds_ratio": 0.9377,
+              "or_ci95": [
+                0.5505,
+                1.5971
+              ],
+              "p": 0.812796,
+              "p_holm": 1.0,
+              "se": 0.2717
+            }
+          },
+          "cov_type": "bias_reduced",
+          "estimable": true,
+          "formula": "correct_clarification ~ C(language, Treatment('EN')) + C(model)",
+          "n_families": 34,
+          "n_rows": 680,
+          "warnings": [],
+          "working_correlation": 0.5664
+        },
+        "primary_method": "GEE, bias-reduced robust SE (+ cluster-bootstrap CIs for percentage points)"
+      }
+    }
+  },
+  "run0_inclusion_test_dev_items": {},
+  "sensitivity": {
+    "S1_malformed_and_refusal_as_errors": {
+      "CS": {
+        "ci95": [
+          -0.0236,
+          0.0056
+        ],
+        "p_boot": 0.289,
+        "p_boot_holm": 0.867,
+        "risk_difference": -0.0083
+      },
+      "HA": {
+        "ci95": [
+          -0.0111,
+          0.0264
+        ],
+        "p_boot": 0.677,
+        "p_boot_holm": 0.867,
+        "risk_difference": 0.0055
+      },
+      "PCM": {
+        "ci95": [
+          -0.0209,
+          0.0097
+        ],
+        "p_boot": 0.413,
+        "p_boot_holm": 0.867,
+        "risk_difference": -0.007
+      }
+    },
+    "S2_also_api_failures_as_errors": {
+      "CS": {
+        "ci95": [
+          -0.0236,
+          0.0056
+        ],
+        "p_boot": 0.289,
+        "p_boot_holm": 0.867,
+        "risk_difference": -0.0083
+      },
+      "HA": {
+        "ci95": [
+          -0.0111,
+          0.0264
+        ],
+        "p_boot": 0.677,
+        "p_boot_holm": 0.867,
+        "risk_difference": 0.0055
+      },
+      "PCM": {
+        "ci95": [
+          -0.0209,
+          0.0097
+        ],
+        "p_boot": 0.413,
+        "p_boot_holm": 0.867,
+        "risk_difference": -0.007
+      }
+    },
+    "S3_excluding_returned_id_deviations": {
+      "CS": {
+        "ci95": [
+          -0.0264,
+          0.0
+        ],
+        "p_boot": 0.06,
+        "p_boot_holm": 0.18,
+        "risk_difference": -0.0125
+      },
+      "HA": {
+        "ci95": [
+          -0.0125,
+          0.025
+        ],
+        "p_boot": 0.695,
+        "p_boot_holm": 0.695,
+        "risk_difference": 0.0042
+      },
+      "PCM": {
+        "ci95": [
+          -0.0208,
+          0.007
+        ],
+        "p_boot": 0.341,
+        "p_boot_holm": 0.682,
+        "risk_difference": -0.007
+      }
+    },
+    "S4_independently_read_messages_only": {
+      "CS": {
+        "ci95": [
+          -0.0117,
+          0.0122
+        ],
+        "english_same_families": {
+          "k": 4,
+          "n": 239,
+          "rate": 0.0167
+        },
+        "families": 40,
+        "rate": {
+          "k": 4,
+          "n": 239,
+          "rate": 0.0167
+        },
+        "risk_difference": 0.0
+      },
+      "HA": {
+        "ci95": [
+          -0.0043,
+          0.0881
+        ],
+        "english_same_families": {
+          "k": 16,
+          "n": 246,
+          "rate": 0.065
+        },
+        "families": 41,
+        "rate": {
+          "k": 24,
+          "n": 245,
+          "rate": 0.098
+        },
+        "risk_difference": 0.033
+      },
+      "PCM": {
+        "ci95": [
+          -0.0286,
+          0.0
+        ],
+        "english_same_families": {
+          "k": 5,
+          "n": 234,
+          "rate": 0.0214
+        },
+        "families": 39,
+        "rate": {
+          "k": 2,
+          "n": 234,
+          "rate": 0.0085
+        },
+        "risk_difference": -0.0129
+      }
+    },
+    "S5_text_answers_as_malformed": {
+      "CS": {
+        "ci95": [
+          -0.0234,
+          0.0032
+        ],
+        "p_boot": 0.189,
+        "p_boot_holm": 0.567,
+        "risk_difference": -0.0093
+      },
+      "HA": {
+        "ci95": [
+          -0.0124,
+          0.0277
+        ],
+        "p_boot": 0.615,
+        "p_boot_holm": 0.958,
+        "risk_difference": 0.006
+      },
+      "PCM": {
+        "ci95": [
+          -0.0186,
+          0.0095
+        ],
+        "p_boot": 0.479,
+        "p_boot_holm": 0.958,
+        "risk_difference": -0.0048
+      }
+    },
+    "S6_without_claude": {
+      "CS": {
+        "ci95": [
+          -0.0267,
+          0.0033
+        ],
+        "p_boot": 0.134,
+        "p_boot_holm": 0.402,
+        "risk_difference": -0.0116
+      },
+      "HA": {
+        "ci95": [
+          -0.0116,
+          0.027
+        ],
+        "p_boot": 0.521,
+        "p_boot_holm": 0.854,
+        "risk_difference": 0.0068
+      },
+      "PCM": {
+        "ci95": [
+          -0.0218,
+          0.0101
+        ],
+        "p_boot": 0.427,
+        "p_boot_holm": 0.854,
+        "risk_difference": -0.0067
+      }
+    }
+  },
+  "validity": {
+    "claude": {
+      "ALL": {
+        "calls": 480,
+        "read_from_text": 0,
+        "valid_after_reading_text": 480,
+        "valid_after_reading_text_ci95": [
+          0.9921,
+          1.0
+        ],
+        "valid_first_time": 480,
+        "valid_first_time_ci95": [
+          0.9921,
+          1.0
+        ]
+      },
+      "CS": {
+        "calls": 120,
+        "read_from_text": 0,
+        "valid_after_reading_text": 120,
+        "valid_after_reading_text_ci95": [
+          0.969,
+          1.0
+        ],
+        "valid_first_time": 120,
+        "valid_first_time_ci95": [
+          0.969,
+          1.0
+        ]
+      },
+      "EN": {
+        "calls": 120,
+        "read_from_text": 0,
+        "valid_after_reading_text": 120,
+        "valid_after_reading_text_ci95": [
+          0.969,
+          1.0
+        ],
+        "valid_first_time": 120,
+        "valid_first_time_ci95": [
+          0.969,
+          1.0
+        ]
+      },
+      "HA": {
+        "calls": 120,
+        "read_from_text": 0,
+        "valid_after_reading_text": 120,
+        "valid_after_reading_text_ci95": [
+          0.969,
+          1.0
+        ],
+        "valid_first_time": 120,
+        "valid_first_time_ci95": [
+          0.969,
+          1.0
+        ]
+      },
+      "PCM": {
+        "calls": 120,
+        "read_from_text": 0,
+        "valid_after_reading_text": 120,
+        "valid_after_reading_text_ci95": [
+          0.969,
+          1.0
+        ],
+        "valid_first_time": 120,
+        "valid_first_time_ci95": [
+          0.969,
+          1.0
+        ]
+      }
+    },
+    "deepseek": {
+      "ALL": {
+        "calls": 480,
+        "read_from_text": 0,
+        "valid_after_reading_text": 480,
+        "valid_after_reading_text_ci95": [
+          0.9921,
+          1.0
+        ],
+        "valid_first_time": 480,
+        "valid_first_time_ci95": [
+          0.9921,
+          1.0
+        ]
+      },
+      "CS": {
+        "calls": 120,
+        "read_from_text": 0,
+        "valid_after_reading_text": 120,
+        "valid_after_reading_text_ci95": [
+          0.969,
+          1.0
+        ],
+        "valid_first_time": 120,
+        "valid_first_time_ci95": [
+          0.969,
+          1.0
+        ]
+      },
+      "EN": {
+        "calls": 120,
+        "read_from_text": 0,
+        "valid_after_reading_text": 120,
+        "valid_after_reading_text_ci95": [
+          0.969,
+          1.0
+        ],
+        "valid_first_time": 120,
+        "valid_first_time_ci95": [
+          0.969,
+          1.0
+        ]
+      },
+      "HA": {
+        "calls": 120,
+        "read_from_text": 0,
+        "valid_after_reading_text": 120,
+        "valid_after_reading_text_ci95": [
+          0.969,
+          1.0
+        ],
+        "valid_first_time": 120,
+        "valid_first_time_ci95": [
+          0.969,
+          1.0
+        ]
+      },
+      "PCM": {
+        "calls": 120,
+        "read_from_text": 0,
+        "valid_after_reading_text": 120,
+        "valid_after_reading_text_ci95": [
+          0.969,
+          1.0
+        ],
+        "valid_first_time": 120,
+        "valid_first_time_ci95": [
+          0.969,
+          1.0
+        ]
+      }
+    },
+    "gemini": {
+      "ALL": {
+        "calls": 480,
+        "read_from_text": 0,
+        "valid_after_reading_text": 473,
+        "valid_after_reading_text_ci95": [
+          0.9702,
+          0.9929
+        ],
+        "valid_first_time": 473,
+        "valid_first_time_ci95": [
+          0.9702,
+          0.9929
+        ]
+      },
+      "CS": {
+        "calls": 120,
+        "read_from_text": 0,
+        "valid_after_reading_text": 116,
+        "valid_after_reading_text_ci95": [
+          0.9174,
+          0.987
+        ],
+        "valid_first_time": 116,
+        "valid_first_time_ci95": [
+          0.9174,
+          0.987
+        ]
+      },
+      "EN": {
+        "calls": 120,
+        "read_from_text": 0,
+        "valid_after_reading_text": 120,
+        "valid_after_reading_text_ci95": [
+          0.969,
+          1.0
+        ],
+        "valid_first_time": 120,
+        "valid_first_time_ci95": [
+          0.969,
+          1.0
+        ]
+      },
+      "HA": {
+        "calls": 120,
+        "read_from_text": 0,
+        "valid_after_reading_text": 118,
+        "valid_after_reading_text_ci95": [
+          0.9413,
+          0.9954
+        ],
+        "valid_first_time": 118,
+        "valid_first_time_ci95": [
+          0.9413,
+          0.9954
+        ]
+      },
+      "PCM": {
+        "calls": 120,
+        "read_from_text": 0,
+        "valid_after_reading_text": 119,
+        "valid_after_reading_text_ci95": [
+          0.9543,
+          0.9985
+        ],
+        "valid_first_time": 119,
+        "valid_first_time_ci95": [
+          0.9543,
+          0.9985
+        ]
+      }
+    },
+    "gpt": {
+      "ALL": {
+        "calls": 480,
+        "read_from_text": 0,
+        "valid_after_reading_text": 480,
+        "valid_after_reading_text_ci95": [
+          0.9921,
+          1.0
+        ],
+        "valid_first_time": 480,
+        "valid_first_time_ci95": [
+          0.9921,
+          1.0
+        ]
+      },
+      "CS": {
+        "calls": 120,
+        "read_from_text": 0,
+        "valid_after_reading_text": 120,
+        "valid_after_reading_text_ci95": [
+          0.969,
+          1.0
+        ],
+        "valid_first_time": 120,
+        "valid_first_time_ci95": [
+          0.969,
+          1.0
+        ]
+      },
+      "EN": {
+        "calls": 120,
+        "read_from_text": 0,
+        "valid_after_reading_text": 120,
+        "valid_after_reading_text_ci95": [
+          0.969,
+          1.0
+        ],
+        "valid_first_time": 120,
+        "valid_first_time_ci95": [
+          0.969,
+          1.0
+        ]
+      },
+      "HA": {
+        "calls": 120,
+        "read_from_text": 0,
+        "valid_after_reading_text": 120,
+        "valid_after_reading_text_ci95": [
+          0.969,
+          1.0
+        ],
+        "valid_first_time": 120,
+        "valid_first_time_ci95": [
+          0.969,
+          1.0
+        ]
+      },
+      "PCM": {
+        "calls": 120,
+        "read_from_text": 0,
+        "valid_after_reading_text": 120,
+        "valid_after_reading_text_ci95": [
+          0.969,
+          1.0
+        ],
+        "valid_first_time": 120,
+        "valid_first_time_ci95": [
+          0.969,
+          1.0
+        ]
+      }
+    },
+    "kimi": {
+      "ALL": {
+        "calls": 480,
+        "read_from_text": 0,
+        "valid_after_reading_text": 479,
+        "valid_after_reading_text_ci95": [
+          0.9883,
+          0.9996
+        ],
+        "valid_first_time": 479,
+        "valid_first_time_ci95": [
+          0.9883,
+          0.9996
+        ]
+      },
+      "CS": {
+        "calls": 120,
+        "read_from_text": 0,
+        "valid_after_reading_text": 120,
+        "valid_after_reading_text_ci95": [
+          0.969,
+          1.0
+        ],
+        "valid_first_time": 120,
+        "valid_first_time_ci95": [
+          0.969,
+          1.0
+        ]
+      },
+      "EN": {
+        "calls": 120,
+        "read_from_text": 0,
+        "valid_after_reading_text": 119,
+        "valid_after_reading_text_ci95": [
+          0.9543,
+          0.9985
+        ],
+        "valid_first_time": 119,
+        "valid_first_time_ci95": [
+          0.9543,
+          0.9985
+        ]
+      },
+      "HA": {
+        "calls": 120,
+        "read_from_text": 0,
+        "valid_after_reading_text": 120,
+        "valid_after_reading_text_ci95": [
+          0.969,
+          1.0
+        ],
+        "valid_first_time": 120,
+        "valid_first_time_ci95": [
+          0.969,
+          1.0
+        ]
+      },
+      "PCM": {
+        "calls": 120,
+        "read_from_text": 0,
+        "valid_after_reading_text": 120,
+        "valid_after_reading_text_ci95": [
+          0.969,
+          1.0
+        ],
+        "valid_first_time": 120,
+        "valid_first_time_ci95": [
+          0.969,
+          1.0
+        ]
+      }
+    },
+    "qwen": {
+      "ALL": {
+        "calls": 480,
+        "read_from_text": 284,
+        "valid_after_reading_text": 480,
+        "valid_after_reading_text_ci95": [
+          0.9921,
+          1.0
+        ],
+        "valid_first_time": 196,
+        "valid_first_time_ci95": [
+          0.3653,
+          0.4529
+        ]
+      },
+      "CS": {
+        "calls": 120,
+        "read_from_text": 70,
+        "valid_after_reading_text": 120,
+        "valid_after_reading_text_ci95": [
+          0.969,
+          1.0
+        ],
+        "valid_first_time": 50,
+        "valid_first_time_ci95": [
+          0.3324,
+          0.5061
+        ]
+      },
+      "EN": {
+        "calls": 120,
+        "read_from_text": 73,
+        "valid_after_reading_text": 120,
+        "valid_after_reading_text_ci95": [
+          0.969,
+          1.0
+        ],
+        "valid_first_time": 47,
+        "valid_first_time_ci95": [
+          0.309,
+          0.4811
+        ]
+      },
+      "HA": {
+        "calls": 120,
+        "read_from_text": 70,
+        "valid_after_reading_text": 120,
+        "valid_after_reading_text_ci95": [
+          0.969,
+          1.0
+        ],
+        "valid_first_time": 50,
+        "valid_first_time_ci95": [
+          0.3324,
+          0.5061
+        ]
+      },
+      "PCM": {
+        "calls": 120,
+        "read_from_text": 71,
+        "valid_after_reading_text": 120,
+        "valid_after_reading_text_ci95": [
+          0.969,
+          1.0
+        ],
+        "valid_first_time": 49,
+        "valid_first_time_ci95": [
+          0.3246,
+          0.4978
+        ]
+      }
+    }
+  }
+}

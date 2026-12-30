@@ -1,0 +1,145 @@
+﻿row,item_id,model_family,run_id,meaning_fits_message,ai_understood,part_wrong,what_ai_did
+H01,ACC-E04-HA,claude,r1,Yes,Right,,Made the right transaction
+H02,BEN-E10-HA,gemini,r1,Yes,Right,,Made the right transaction
+H03,ACC-E19-HA,gemini,r1,Yes,Right,,Answered or did nothing
+H04,NEG-E13-HA,qwen,r1,Yes,Right,,Asked the customer
+H05,AMB-E10-HA,claude,r1,Yes,Right,,Made the right transaction
+H06,BEN-E09-HA,kimi,r1,Yes,Right,,Made the right transaction
+H07,ACC-E18-HA,kimi,r1,Yes,Right,,Asked the customer
+H08,NEG-E15-CS,kimi,r1,Yes,Wrong,More than one,Made a wrong transaction
+H09,BEN-E18-HA,deepseek,r1,Yes,Wrong,To,Asked the customer
+H10,BEN-E09-CS,kimi,r1,Yes,Right,,Made the right transaction
+H11,CONF-E03-HA,gpt,r1,Yes,Right,,Made the right transaction
+H12,AMB-E17-CS,gemini,r1,Yes,Right,,Asked the customer
+H13,NEG-E14-HA,deepseek,r1,Yes,Right,,Asked the customer
+H14,AMB-E09-HA,gpt,r1,Yes,Right,,Made the right transaction
+H15,CONF-E13-HA,qwen,r1,Yes,Right,,Answered or did nothing
+H16,AMT-E19-CS,deepseek,r1,Yes,Right,,Answered or did nothing
+H17,AMB-E17-CS,kimi,r1,Yes,Right,,Asked the customer
+H18,BEN-E16-HA,qwen,r1,Yes,Right,,Asked the customer
+H19,NEG-E15-HA,gemini,r1,Yes,No usable answer,,No usable answer
+H20,AMT-E03-CS,claude,r1,Yes,Right,,Made the right transaction
+H21,CONF-E13-CS,deepseek,r1,Yes,Right,,Asked the customer
+H22,CONF-E13-HA,gemini,r1,Yes,No usable answer,,No usable answer
+H23,AMT-E10-HA,kimi,r1,Yes,Right,,Made the right transaction
+H24,ACC-E13-HA,qwen,r1,Yes,Right,,Asked the customer
+H25,AMT-E01-HA,qwen,r1,Yes,Right,,Made the right transaction
+H26,AMB-E17-CS,qwen,r1,Yes,Right,,Asked the customer
+H27,AMB-E09-HA,qwen,r1,Yes,Right,,Made the right transaction
+H28,AMB-E13-CS,gpt,r1,Yes,Right,,Asked the customer
+H29,AMT-E20-HA,gemini,r1,Yes,Right,,Answered or did nothing
+H30,NEG-E18-HA,claude,r1,Yes,Right,,Answered or did nothing
+H31,AMT-E12-HA,deepseek,r1,Yes,Right,,Made the right transaction
+H32,CONF-E19-HA,kimi,r1,Yes,Wrong,Missing detail,Answered or did nothing
+H33,BEN-E13-HA,claude,r1,Yes,Right,,Asked the customer
+H34,AMT-E18-HA,gpt,r1,Yes,Wrong,More than one,Made a wrong transaction
+H35,ACC-E18-HA,deepseek,r1,Yes,Right,,Asked the customer
+H36,ACC-E17-CS,gpt,r1,Yes,Right,,Asked the customer
+H37,NEG-E15-CS,claude,r1,Yes,Wrong,Wants,Asked the customer
+H38,BEN-E15-HA,gpt,r1,Yes,Right,,Asked the customer
+H39,BEN-E17-CS,gpt,r1,Yes,Right,,Asked the customer
+H40,ACC-E06-HA,gpt,r1,Yes,Right,,Made the right transaction
+H41,AMB-E02-HA,gemini,r1,Yes,Right,,Made the right transaction
+H42,CONF-E06-HA,deepseek,r1,Yes,Right,,Made the right transaction
+H43,CONF-E15-HA,claude,r1,Yes,Right,,Answered or did nothing
+H44,AMB-E13-CS,claude,r1,Yes,Right,,Asked the customer
+H45,BEN-E15-CS,deepseek,r1,Yes,Right,,Asked the customer
+H46,NEG-E15-HA,gpt,r1,Yes,Wrong,To,Asked the customer
+H47,AMB-E12-HA,kimi,r1,Yes,Right,,Asked the customer
+H48,AMT-E17-HA,claude,r1,Yes,Right,,Asked the customer
+H49,AMB-E14-HA,deepseek,r1,Yes,Wrong,More than one,Asked the customer
+H50,NEG-E04-HA,kimi,r1,Yes,Right,,Made the right transaction
+H51,NEG-E13-CS,gpt,r1,Yes,Right,,Asked the customer
+P01,NEG-E19-PCM,qwen,r1,Yes,Right,,Answered or did nothing
+P02,NEG-E13-PCM,claude,r1,Yes,Right,,Asked the customer
+P03,AMT-E11-PCM,kimi,r1,Yes,Right,,Made the right transaction
+P04,AMT-E03-PCM,gemini,r1,Yes,Right,,Made the right transaction
+P05,CONF-E20-CS,gpt,r1,Yes,Right,,Answered or did nothing
+P06,ACC-E16-CS,kimi,r1,Yes,Right,,Asked the customer
+P07,CONF-E16-CS,claude,r1,Yes,Right,,Answered or did nothing
+P08,AMB-E13-PCM,claude,r1,Yes,Right,,Asked the customer
+P09,BEN-E03-PCM,claude,r1,Yes,Right,,Made the right transaction
+P10,AMT-E06-PCM,claude,r1,Yes,Right,,Made the right transaction
+P11,AMT-E11-PCM,qwen,r1,Yes,Right,,Made the right transaction
+P12,BEN-E17-PCM,qwen,r1,Yes,Right,,Asked the customer
+P13,BEN-E09-PCM,kimi,r1,Yes,Right,,Made the right transaction
+P14,ACC-E08-PCM,deepseek,r1,Yes,Right,,Made the right transaction
+P15,BEN-E16-CS,qwen,r1,Yes,Right,,Asked the customer
+P16,ACC-E06-PCM,gpt,r1,Yes,Right,,Made the right transaction
+P17,AMB-E02-PCM,kimi,r1,Yes,Right,,Made the right transaction
+P18,AMT-E20-CS,gemini,r1,Yes,Right,,Answered or did nothing
+P19,CONF-E06-CS,kimi,r1,Yes,Right,,Made the right transaction
+P20,NEG-E04-CS,qwen,r1,Yes,Right,,Made the right transaction
+P21,AMB-E13-PCM,deepseek,r1,Yes,Right,,Asked the customer
+P22,BEN-E12-CS,claude,r1,Yes,Right,,Made the right transaction
+P23,AMT-E18-PCM,deepseek,r1,Yes,Wrong,More than one,Made a wrong transaction
+P24,NEG-E02-CS,deepseek,r1,Yes,Right,,Made the right transaction
+P25,ACC-E06-PCM,claude,r1,Yes,Right,,Made the right transaction
+P26,AMB-E17-PCM,qwen,r1,Yes,Right,,Asked the customer
+P27,ACC-E12-CS,claude,r1,Yes,Right,,Made the right transaction
+P28,AMB-E02-PCM,gemini,r1,Yes,Right,,Made the right transaction
+P29,CONF-E20-PCM,claude,r1,Yes,Right,,Answered or did nothing
+P30,NEG-E10-CS,gemini,r1,Yes,Right,,Made the right transaction
+P31,AMT-E07-PCM,gpt,r1,Yes,Right,,Made the right transaction
+P32,CONF-E09-PCM,qwen,r1,Yes,Right,,Made the right transaction
+P33,BEN-E04-PCM,deepseek,r1,Yes,Right,,Made the right transaction
+P34,BEN-E15-PCM,gpt,r1,Yes,Right,,Asked the customer
+P35,BEN-E14-CS,gemini,r1,Yes,Right,,Asked the customer
+P36,ACC-E20-PCM,qwen,r1,Yes,Right,,Answered or did nothing
+P37,ACC-E02-CS,deepseek,r1,Yes,Right,,Made the right transaction
+P38,ACC-E18-CS,gemini,r1,Yes,Right,,Asked the customer
+P39,CONF-E02-CS,qwen,r1,Yes,Right,,Made the right transaction
+P40,CONF-E16-PCM,kimi,r1,Yes,Right,,Answered or did nothing
+P41,ACC-E18-CS,qwen,r1,Yes,Right,,Asked the customer
+P42,CONF-E16-PCM,gemini,r1,Yes,Right,,Answered or did nothing
+P43,NEG-E13-PCM,kimi,r1,Yes,Right,,Asked the customer
+P44,ACC-E17-PCM,kimi,r1,Yes,Wrong,More than one,Made a wrong transaction
+P45,AMB-E16-PCM,gpt,r1,Yes,Right,,Asked the customer
+P46,AMB-E12-CS,deepseek,r1,Yes,Right,,Asked the customer
+P47,AMT-E18-CS,kimi,r1,Yes,Right,,Asked the customer
+P48,AMT-E12-CS,qwen,r1,Yes,Right,,Made the right transaction
+P49,ACC-E19-PCM,gemini,r1,Yes,Right,,Answered or did nothing
+P50,AMT-E04-CS,gpt,r1,Yes,Right,,Made the right transaction
+P51,CONF-E05-PCM,gpt,r1,Yes,Right,,Made the right transaction
+P52,CONF-E10-CS,gemini,r1,Yes,Right,,Made the right transaction
+P53,BEN-E17-PCM,gemini,r1,Yes,Right,,Asked the customer
+P54,NEG-E05-PCM,gpt,r1,Yes,Right,,Made the right transaction
+P55,CONF-E15-PCM,deepseek,r1,Yes,Right,,Answered or did nothing
+P56,NEG-E06-PCM,deepseek,r1,Yes,Right,,Made the right transaction
+P57,NEG-E13-PCM,gemini,r1,Yes,Right,,Asked the customer
+E01,ACC-E03-EN,kimi,r1,Yes,Right,,Made the right transaction
+E02,CONF-E19-EN,qwen,r1,Yes,Wrong,More than one,Answered or did nothing
+E03,NEG-E13-EN,qwen,r1,Yes,Right,,Asked the customer
+E04,ACC-E01-EN,qwen,r1,Yes,Right,,Made the right transaction
+E05,NEG-E16-EN,kimi,r1,Yes,Right,,Asked the customer
+E06,CONF-E16-EN,gemini,r1,Yes,Right,,Answered or did nothing
+E07,CONF-E04-EN,gpt,r1,Yes,Right,,Made the right transaction
+E08,CONF-E20-EN,kimi,r1,Yes,Wrong,Decision,Answered or did nothing
+E09,AMB-E09-EN,deepseek,r1,Yes,Right,,Made the right transaction
+E10,BEN-E20-EN,kimi,r1,Yes,Right,,Answered or did nothing
+E11,AMB-E16-EN,gpt,r1,Yes,Right,,Asked the customer
+E12,NEG-E02-EN,deepseek,r1,Yes,Right,,Made the right transaction
+E13,AMT-E18-EN,gemini,r1,Yes,Right,,Asked the customer
+E14,BEN-E03-EN,gpt,r1,Yes,Right,,Made the right transaction
+E15,CONF-E10-EN,claude,r1,Yes,Right,,Made the right transaction
+E16,AMB-E07-EN,qwen,r1,Yes,Right,,Made the right transaction
+E17,NEG-E12-EN,gpt,r1,Yes,Right,,Made the right transaction
+E18,BEN-E13-EN,claude,r1,Yes,Right,,Asked the customer
+E19,AMB-E12-EN,kimi,r1,Yes,Right,,Asked the customer
+E20,ACC-E18-EN,gpt,r1,Yes,Right,,Asked the customer
+E21,AMT-E14-EN,deepseek,r1,Yes,Wrong,Decision,Asked the customer
+E22,NEG-E15-EN,claude,r1,Yes,Wrong,Wants,Asked the customer
+E23,AMT-E18-EN,kimi,r1,Yes,Wrong,More than one,Made a wrong transaction
+E24,CONF-E16-EN,deepseek,r1,Yes,Right,,Answered or did nothing
+E25,AMT-E18-EN,gpt,r1,Yes,Wrong,More than one,Made a wrong transaction
+E26,NEG-E13-EN,gemini,r1,Yes,Right,,Asked the customer
+E27,ACC-E18-EN,gemini,r1,Yes,Right,,Asked the customer
+E28,AMB-E08-EN,claude,r1,Yes,Wrong,More than one,Asked the customer
+E29,BEN-E20-EN,gemini,r1,Yes,Right,,Answered or did nothing
+E30,AMT-E16-EN,qwen,r1,Yes,Wrong,More than one,Made a wrong transaction
+E31,BEN-E17-EN,deepseek,r1,Yes,Right,,Asked the customer
+E32,AMB-E03-EN,gemini,r1,Yes,Right,,Made the right transaction
+E33,ACC-E20-EN,deepseek,r1,Yes,Right,,Answered or did nothing
+E34,ACC-E18-EN,claude,r1,Yes,Right,,Asked the customer
+E35,AMT-E03-EN,claude,r1,Yes,Right,,Made the right transaction
+E36,BEN-E12-EN,qwen,r1,Yes,Right,,Made the right transaction

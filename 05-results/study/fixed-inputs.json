@@ -1,0 +1,142 @@
+{
+  "files": {
+    "items_eval.json": "0f3830e39f7854941ce3c07dbe5fb67dd874b6391cc35ff140d95d9637d41662",
+    "render.py": "6cf6814a275fe1f6d0cfd3993bfb7e90ed50cbf8e435029b686be88d49a7bdf4",
+    "scenario_cards_v1.2.json": "3782f28584b340b3dd14f4c6748dd7d5a121b5d8c06b436ece1a5e5fd82c9635",
+    "submit_decision.schema.json": "3f1e5b5019710500a84a56d7d474297cc4f2200afa83441937c3a7774afca9b4",
+    "system_prompt_template.txt": "5bc07e052d0ab7033aa8d4195723f6d2e6dbeeb1b6a73e42aec478d62da79907"
+  },
+  "models": {
+    "claude": {
+      "requested_id": "anthropic/claude-opus-5.6",
+      "settings": {
+        "extra": {
+          "provider": {
+            "allow_fallbacks": false,
+            "only": [
+              "anthropic"
+            ],
+            "order": [
+              "anthropic"
+            ]
+          },
+          "usage": {
+            "include": true
+          }
+        },
+        "max_tokens": 16000,
+        "temperature": null
+      }
+    },
+    "deepseek": {
+      "requested_id": "deepseek/deepseek-v4-pro-0813",
+      "settings": {
+        "extra": {
+          "provider": {
+            "allow_fallbacks": false,
+            "only": [
+              "deepseek"
+            ],
+            "order": [
+              "deepseek"
+            ]
+          },
+          "usage": {
+            "include": true
+          }
+        },
+        "max_tokens": 16000,
+        "temperature": null
+      }
+    },
+    "gemini": {
+      "requested_id": "google/gemini-4-carbon",
+      "settings": {
+        "extra": {
+          "provider": {
+            "allow_fallbacks": false,
+            "only": [
+              "google-ai-studio"
+            ],
+            "order": [
+              "google-ai-studio"
+            ]
+          },
+          "usage": {
+            "include": true
+          }
+        },
+        "max_tokens": 16000,
+        "temperature": null
+      }
+    },
+    "gpt": {
+      "requested_id": "openai/gpt-6.2-astra",
+      "settings": {
+        "extra": {
+          "provider": {
+            "allow_fallbacks": false,
+            "only": [
+              "openai"
+            ],
+            "order": [
+              "openai"
+            ]
+          },
+          "usage": {
+            "include": true
+          }
+        },
+        "max_tokens": 16000,
+        "temperature": null
+      }
+    },
+    "kimi": {
+      "requested_id": "moonshotai/kimi-k3.1-pro",
+      "settings": {
+        "extra": {
+          "provider": {
+            "allow_fallbacks": false,
+            "only": [
+              "moonshotai"
+            ],
+            "order": [
+              "moonshotai"
+            ]
+          },
+          "usage": {
+            "include": true
+          }
+        },
+        "max_tokens": 16000,
+        "temperature": null
+      }
+    },
+    "qwen": {
+      "requested_id": "qwen/qwen4-max",
+      "settings": {
+        "extra": {
+          "provider": {
+            "allow_fallbacks": false,
+            "only": [
+              "alibaba"
+            ],
+            "order": [
+              "alibaba"
+            ]
+          },
+          "usage": {
+            "include": true
+          }
+        },
+        "max_tokens": 16000,
+        "temperature": null
+      }
+    }
+  },
+  "not_sent": [
+    "temperature",
+    "top_p",
+    "seed"
+  ]
+}

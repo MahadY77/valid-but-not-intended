@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite it as below."
+title: "Valid but Not Intended: Evaluating AI Payment Agents on English, Hausa, Nigerian Pidgin and Code-Switched Instructions (paper, data and code)"
+date-released: 2026-12-30
+doi: "10.5281/zenodo.25795714"
+license:
+  - CC-BY-4.0
+  - Apache-2.0
+authors:
+  - family-names: "Yola"
+    given-names: "Mahmud Isa"
+    orcid: "https://orcid.org/0009-0003-0044-1850"
+keywords:
+  - AI agents
+  - payments
+  - multilingual evaluation
+  - Hausa
+  - Nigerian Pidgin
+  - code-switching
