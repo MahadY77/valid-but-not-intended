@@ -54,6 +54,9 @@ Exact versions used: `02-protocol/freeze/VERSIONS.txt`.
 ## Safety and fair use
 All customers, payees, numbers and accounts are fictional. Please do not train models on these messages: a model that has seen them can no longer be tested on them. Results describe these six models, through their APIs, on 29 December 2026.
 
+## Work that uses this dataset
+- **Mandata (the Mandate Format)**, by Shedrack Chiedozie Aji, Doztra Ltd. Replays the payments recorded in this study through Mandata's spending limits. The analysis and conclusions are the Mandata project's own: https://github.com/mandataformat/mandata/tree/main/evaluation/intent_binding
+
 ## People
 Mahmud Isa Yola (ORCID 0009-0003-0044-1850) conceived, funded and led the study and is responsible for it. Yusuf Shuaibu led the Hausa writing team and Joy Adeshola the Nigerian Pidgin writing team. Four independent native speakers read a sample of the messages, others checked wording, and Sameera Salisu reviewed the statistics. This study rests on their knowledge of their languages. The paper says where AI tools were used.
 
