@@ -2,7 +2,7 @@
 
 Paper, messages, answer key, code and scored results for *Valid but Not Intended: Evaluating AI Payment Agents on English, Hausa, Nigerian Pidgin and Code-Switched Instructions* (Yola, M. I.).
 
-**DOI:** https://doi.org/10.5281/zenodo.25795714 · **Released:** 30 December 2026 · **Registration:** https://osf.io/ap6s5 (28 December 2026, before the main study)
+**Paper:** https://arxiv.org/abs/2612.50560 · **Data and code:** https://doi.org/10.5281/zenodo.25795714 · **Released:** 30 December 2026 · **Registration:** https://osf.io/ap6s5 (28 December 2026, before the main study)
 
 ## What we tested
 Does an AI payment agent keep the customer's meaning when the customer types in English, romanised Hausa, Nigerian Pidgin or a natural mix? And do ordinary bank rules, simulated in code, stop the payments it gets wrong?
@@ -59,6 +59,10 @@ All customers, payees, numbers and accounts are fictional. Please do not train m
 
 ## People
 Mahmud Isa Yola (ORCID 0009-0003-0044-1850) conceived, funded and led the study and is responsible for it. Yusuf Shuaibu led the Hausa writing team and Joy Adeshola the Nigerian Pidgin writing team. Four independent native speakers read a sample of the messages, others checked wording, and Sameera Salisu reviewed the statistics. This study rests on their knowledge of their languages. The paper says where AI tools were used.
+
+## How to cite
+- **The paper:** Yola, M. I. (2026). *Valid but Not Intended: Evaluating AI Payment Agents on English, Hausa, Nigerian Pidgin and Code-Switched Instructions*. arXiv:2612.50560. https://arxiv.org/abs/2612.50560
+- **The data or code:** the same author, year and title, with https://doi.org/10.5281/zenodo.25795714
 
 ## Licence
 Code (`03-harness/`, `reproduce.py`): Apache-2.0, `LICENSE-CODE`. Everything else: CC BY 4.0, `LICENSE-DATA`.

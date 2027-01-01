@@ -3,6 +3,13 @@ message: "If you use this dataset or code, please cite it as below."
 title: "Valid but Not Intended: Evaluating AI Payment Agents on English, Hausa, Nigerian Pidgin and Code-Switched Instructions (paper, data and code)"
 date-released: 2026-12-30
 doi: "10.5281/zenodo.25795714"
+identifiers:
+  - type: other
+    value: "arXiv:2612.50560"
+    description: "The paper on arXiv"
+  - type: url
+    value: "https://arxiv.org/abs/2612.50560"
+    description: "The paper on arXiv"
 license:
   - CC-BY-4.0
   - Apache-2.0
