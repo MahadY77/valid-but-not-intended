@@ -31,7 +31,7 @@ The second row was worked out after registration, when a hand check showed that 
 ## Contents
 | Folder | What is in it |
 |---|---|
-| `paper/` | The paper |
+| `paper/` | The paper: `Valid-but-Not-Intended-arXiv.pdf` is the arXiv version. `Valid-but-Not-Intended.pdf` is the first release, as archived on Zenodo |
 | `02-protocol/` | SHA-256 list of the files frozen at registration, and the software versions. The protocol and its amendments are at https://osf.io/ap6s5 |
 | `03-harness/` | The code: prompt, tool description, runner, normaliser, scorer, simulated bank rules, analysis, tests |
 | `04-scenarios/` | 144 scenarios (24 trial, 120 main), messages and key |
